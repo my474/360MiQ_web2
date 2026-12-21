@@ -632,24 +632,36 @@ function adsBlocked(callback){
                 <?php endif; ?>
                 <div class="card clean-card text-center container" style="padding-right:0;padding-left:0">
                     <div class="panel panel-default" style="margin: 5px 0 0;">
-                        <?php if ($miq_account_user): ?>
+                        <?php
+                        $indicatorTab = static function ($number) use ($miq_account_user) {
+                            if ($miq_account_user) {
+                                $active = $number === 1 ? ' active' : '';
+                                return '<a class="nav-link' . $active . ' mynav-link" role="tab" data-toggle="tab" href="#tab-' . $number . '">';
+                            }
+                            if ($number === 1) {
+                                return '<a class="nav-link active" href="#chartcontainerA1" aria-current="true">';
+                            }
+                            return '<a class="nav-link" href="#research-access" title="Sign in to view" aria-describedby="research-access-title">'
+                                . '<svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14" fill="none" stroke="currentColor" stroke-width="1.4">'
+                                . '<rect x="1" y="6" width="10" height="7" rx="1.5"/><path d="M3 6V4a3 3 0 0 1 6 0v2"/></svg>&nbsp;';
+                        };
+                        ?>
                         <ul class="nav nav-tabs panel-heading not-selectable">
-                            <li class="nav-item"><a class="nav-link active mynav-link" role="tab" data-toggle="tab" href="#tab-1">Market Breadth&nbsp;<span class="help-tip mytooltip" data-tooltip="Market breadth refers to how many stocks fulfill a given condition (eg. Close > MA50). A benchmark index may fulfill a condition while less than half the stocks do. This would be a warning sign that the market is not as strong."></span></a></li>
-                            <li class="nav-item" <?php if ($data != "HKEX" && $data != "SHSE" && $data != "SZSE" && $data != "NYSE" && $data != "NASDAQ") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-2"><?php if ($short_Margin == "SZSEShortMargin" || $short_Margin == "SHSEShortMargin") echo "Short Selling & Margin Debt"; else if ($short_Margin == "HKEXShortSelling") echo "Short Selling Ratio"; else echo "Margin Debt"; ?></a></li>
-                            <li class="nav-item"><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-3">Sector</a></li>
-                            <li class="nav-item"><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-4">Valuation&nbsp;<span class="help-tip mytooltip" data-tooltip="PE Band is computed using historical PE Ratio and price, so that it has the benefit of both fundamental and technical factors. The higher the price relative to the band the more expensive it is in terms of PE Ratio, and vice versa."></span></a></li>
-                            <li class="nav-item"><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-5">Adv Dec</a></li>
-                            <li class="nav-item" <?php if ($data != "HKEX") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-6">Stock Connect Southbound</a></li>
-                            <li class="nav-item" <?php if ($data != "HKEX") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-7">Housing</a></li>
-                            <li class="nav-item" <?php if ($data != "NYSE" && $data != "SHSE") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-8">Sentiment</a></li>
-                            <li class="nav-item" <?php if ($data != "NYSE") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-9">Since 1700</a></li>
-                            <li class="nav-item" <?php if ($data != "HKEX") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-10">Since 1841</a></li>
-                            <li class="nav-item" <?php if ($data != "NYSE") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-11">Gold</a></li>
-                            <li class="nav-item" <?php if ($data != "HKEX") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-12">HSI + HSCEI + HSTECH Constituents</a></li>
-                            <li class="nav-item" <?php if ($data != "NYSE" && $data != "NASDAQ") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-13">S&P 100 Constituents</a></li>
-                            <li class="nav-item" <?php if ($data != "NYSE" && $data != "NASDAQ") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-14">Nasdaq 100 Constituents</a></li>
+                            <li class="nav-item"><?= $indicatorTab(1) ?>Market Breadth&nbsp;<span class="help-tip mytooltip" data-tooltip="Market breadth refers to how many stocks fulfill a given condition (eg. Close > MA50). A benchmark index may fulfill a condition while less than half the stocks do. This would be a warning sign that the market is not as strong."></span></a></li>
+                            <li class="nav-item" <?php if ($data != "HKEX" && $data != "SHSE" && $data != "SZSE" && $data != "NYSE" && $data != "NASDAQ") echo " style='display: none'"; ?>><?= $indicatorTab(2) ?><?php if ($short_Margin == "SZSEShortMargin" || $short_Margin == "SHSEShortMargin") echo "Short Selling & Margin Debt"; else if ($short_Margin == "HKEXShortSelling") echo "Short Selling Ratio"; else echo "Margin Debt"; ?></a></li>
+                            <li class="nav-item"><?= $indicatorTab(3) ?>Sector</a></li>
+                            <li class="nav-item"><?= $indicatorTab(4) ?>Valuation&nbsp;<span class="help-tip mytooltip" data-tooltip="PE Band is computed using historical PE Ratio and price, so that it has the benefit of both fundamental and technical factors. The higher the price relative to the band the more expensive it is in terms of PE Ratio, and vice versa."></span></a></li>
+                            <li class="nav-item"><?= $indicatorTab(5) ?>Adv Dec</a></li>
+                            <li class="nav-item" <?php if ($data != "HKEX") echo " style='display: none'"; ?>><?= $indicatorTab(6) ?>Stock Connect Southbound</a></li>
+                            <li class="nav-item" <?php if ($data != "HKEX") echo " style='display: none'"; ?>><?= $indicatorTab(7) ?>Housing</a></li>
+                            <li class="nav-item" <?php if ($data != "NYSE" && $data != "SHSE") echo " style='display: none'"; ?>><?= $indicatorTab(8) ?>Sentiment</a></li>
+                            <li class="nav-item" <?php if ($data != "NYSE") echo " style='display: none'"; ?>><?= $indicatorTab(9) ?>Since 1700</a></li>
+                            <li class="nav-item" <?php if ($data != "HKEX") echo " style='display: none'"; ?>><?= $indicatorTab(10) ?>Since 1841</a></li>
+                            <li class="nav-item" <?php if ($data != "NYSE") echo " style='display: none'"; ?>><?= $indicatorTab(11) ?>Gold</a></li>
+                            <li class="nav-item" <?php if ($data != "HKEX") echo " style='display: none'"; ?>><?= $indicatorTab(12) ?>HSI + HSCEI + HSTECH Constituents</a></li>
+                            <li class="nav-item" <?php if ($data != "NYSE" && $data != "NASDAQ") echo " style='display: none'"; ?>><?= $indicatorTab(13) ?>S&P 100 Constituents</a></li>
+                            <li class="nav-item" <?php if ($data != "NYSE" && $data != "NASDAQ") echo " style='display: none'"; ?>><?= $indicatorTab(14) ?>Nasdaq 100 Constituents</a></li>
                         </ul>
-                        <?php endif; ?>
                         <div class="tab-content panel-body">
                             <div class="tab-pane active" role="tabpanel" id="tab-1">
                                 
@@ -2054,7 +2066,7 @@ function adsBlocked(callback){
         </section>
     </main>
     <?php if (!$miq_account_user): ?>
-    <section class="research-access" aria-labelledby="research-access-title">
+    <section class="research-access" id="research-access" tabindex="-1" aria-labelledby="research-access-title">
         <h2 id="research-access-title">See all market indicators</h2>
         <p>Compare market breadth, sector performance, valuation bands and advance-decline trends.</p>
         <div class="research-actions">

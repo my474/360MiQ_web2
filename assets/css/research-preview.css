@@ -92,6 +92,24 @@ main.page.research-preview {
     margin-bottom: 0;
 }
 
+.indicator-preview .nav-tabs {
+    flex-wrap: wrap;
+}
+
+.indicator-preview .nav-tabs .nav-link {
+    white-space: normal;
+    padding: 9px 12px;
+}
+
+.indicator-preview .nav-tabs svg {
+    vertical-align: -1px;
+}
+
+.indicator-preview #chartcontainerA1,
+.indicator-preview + .research-access {
+    scroll-margin-top: 100px;
+}
+
 .indicator-preview + .research-access {
     margin-top: 28px;
 }
@@ -101,6 +119,10 @@ main.page.research-preview {
 }
 
 @media (max-width: 639px) {
+    .indicator-preview .nav-tabs .nav-link {
+        font-size: .875rem;
+        padding: 9px 8px;
+    }
     .indicator-preview .indicator-title {
         font-size: 1.2rem !important;
     }

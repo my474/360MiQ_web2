@@ -1985,7 +1985,7 @@ function ensureStockOptionalLibraries()
 <script src="assets/js/GaugeChart.js"></script>
 <script src="assets/js/RangeChart.js"></script>
 <script src="assets/js/F-Z-M-ScoreChart.js"></script>
-<script src="assets/js/PolarChart-Comment.js"></script>
+<script src="assets/js/PolarChart-Comment.js?v=<?= filemtime(__DIR__ . '/assets/js/PolarChart-Comment.js') ?>"></script>
 <script src="assets/js/TSF.js?v=20260624.1"></script>
 <script src="assets/js/priceDeviation.js?v=20260624.1"></script>
 <script src="assets/js/CCASS.js?v=20260624.1"></script>

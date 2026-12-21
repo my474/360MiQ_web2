@@ -334,19 +334,31 @@ function adsBlocked(callback){
                 <div class="indicator-title" style="text-align:center;font-size:1.7rem;font-weight:500;margin: 70px 0 0;"><?php echo $exchangeName." "; ?>Econ Indicators</div>
                 <div class="card clean-card text-center container" style="margin: 0px 0 0;padding-right:0;padding-left:0">
                     <div class="panel panel-default" style="margin: 5px 0 0;">
-                        <?php if ($miq_account_user): ?>
+                        <?php
+                        $indicatorTab = static function ($number) use ($miq_account_user) {
+                            if ($miq_account_user) {
+                                $active = $number === 1 ? ' active' : '';
+                                return '<a class="nav-link' . $active . ' mynav-link" role="tab" data-toggle="tab" href="#tab-' . $number . '">';
+                            }
+                            if ($number === 1) {
+                                return '<a class="nav-link active" href="#chartcontainerA1" aria-current="true">';
+                            }
+                            return '<a class="nav-link" href="#research-access" title="Sign in to view" aria-describedby="research-access-title">'
+                                . '<svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14" fill="none" stroke="currentColor" stroke-width="1.4">'
+                                . '<rect x="1" y="6" width="10" height="7" rx="1.5"/><path d="M3 6V4a3 3 0 0 1 6 0v2"/></svg>&nbsp;';
+                        };
+                        ?>
                         <ul class="nav nav-tabs panel-heading not-selectable">
-                            <li class="nav-item"><a class="nav-link active mynav-link" role="tab" data-toggle="tab" href="#tab-1">Labor</a></li>
-                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-2">Growth</a></li>
-                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-3">Inflation</a></li>
-                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-4">Interest Rate</a></li>
-                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-5">Consumer & Business</a></li>
-                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-6">Gov Finance</a></li>
-                            <li class="nav-item" <?php if ($country != "HK") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-7">Housing</a></li>
-                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-8">Trade</a></li>
-                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-9">Gold</a></li>
+                            <li class="nav-item"><?= $indicatorTab(1) ?>Labor</a></li>
+                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><?= $indicatorTab(2) ?>Growth</a></li>
+                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><?= $indicatorTab(3) ?>Inflation</a></li>
+                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><?= $indicatorTab(4) ?>Interest Rate</a></li>
+                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><?= $indicatorTab(5) ?>Consumer & Business</a></li>
+                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><?= $indicatorTab(6) ?>Gov Finance</a></li>
+                            <li class="nav-item" <?php if ($country != "HK") echo " style='display: none'"; ?>><?= $indicatorTab(7) ?>Housing</a></li>
+                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><?= $indicatorTab(8) ?>Trade</a></li>
+                            <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><?= $indicatorTab(9) ?>Gold</a></li>
                         </ul>
-                        <?php endif; ?>
                         <div class="tab-content panel-body">
                             <div class="tab-pane active" role="tabpanel" id="tab-1">
                                 <h2 style="text-align:center; margin:15px 0;"><?php echo $exchangeName." ";?>Labor Market</h2>
@@ -1011,7 +1023,7 @@ function adsBlocked(callback){
         </section>
     </main>
     <?php if (!$miq_account_user): ?>
-    <section class="research-access" aria-labelledby="research-access-title">
+    <section class="research-access" id="research-access" tabindex="-1" aria-labelledby="research-access-title">
         <h2 id="research-access-title">See all economic indicators</h2>
         <p><?= $country === 'HK'
             ? 'Follow changes in the labour force, participation and underemployment over time.'

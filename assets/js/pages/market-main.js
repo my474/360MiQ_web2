@@ -370,6 +370,7 @@ if (featuredGrid) {
   window.addEventListener("resize", syncFeaturedHolders);
 }
 window.addEventListener("popstate", function () {
+  if (marketPreview) return;
   const params = new URLSearchParams(window.location.search);
   const tab = params.get("tab") || "1";
   $('.nav-tabs a[href="#tab-' + tab + '"]').tab("show");

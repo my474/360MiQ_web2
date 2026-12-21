@@ -294,8 +294,8 @@ function pchart(stockcode, stockArray, industryArray, isIE)
                 fontFamily: 'Montserrat'
             },
             events: {
-                resize: function (event) {
-                    setLabelEvent(isIE); // for F12 key or very small screen
+                render: function () {
+                    setLabelEvent(isIE, this);
                 },
             }
         },
@@ -484,17 +484,16 @@ function pchart(stockcode, stockArray, industryArray, isIE)
     /* ---- live theme toggle: destroy & recreate ---- */
     if (!window._polarBound) {
       window._polarBound = true;
+      var refreshTimer;
       document.documentElement.addEventListener('themechange', function() {
-        var args = window._polarArgs;
-        if (args) {
+        clearTimeout(refreshTimer);
+        refreshTimer = setTimeout(function() {
+          if (!window._polarArgs || !document.getElementById('polarcontainer')) return;
           var old = window._polarChart;
-          if (old && old.destroy) { try { old.destroy(); } catch(e) {} }
-          var container = document.getElementById('polarcontainer');
-          if (container) { container.innerHTML = ''; }
-          setTimeout(function() {
-            window._polarChart = pchart.apply(null, args);
-          }, 30);
-        }
+          if (old && old.destroy) old.destroy();
+          // Stock Info's pending quote and valuation callbacks use this global.
+          window.polarchart = pchart.apply(null, window._polarArgs);
+        }, 30);
       });
     }
     window._polarChart = polarchart;
@@ -503,11 +502,15 @@ function pchart(stockcode, stockArray, industryArray, isIE)
     return polarchart;
 }
 
-function setLabelEvent(isIE)
+function setLabelEvent(isIE, chart)
 {
+    chart = chart || window._polarChart;
+    var axis = chart && chart.xAxis && chart.xAxis[0];
+    var group = axis && axis.labelGroup && axis.labelGroup.element;
+    if (!group) return;
     if(isIE)
     {
-        var labels = Array.prototype.slice.call(polarchart.xAxis[0].labelGroup.element.childNodes, 0);
+        var labels = Array.prototype.slice.call(group.childNodes, 0);
 
         for (var i = 0; i < labels.length; i++)
         {
@@ -542,7 +545,7 @@ function setLabelEvent(isIE)
     }
     else
     {
-        polarchart.xAxis[0].labelGroup.element.childNodes.forEach(function(label)
+        group.childNodes.forEach(function(label)
         {
             label.style.cursor = "pointer";
             label.onclick = function(){

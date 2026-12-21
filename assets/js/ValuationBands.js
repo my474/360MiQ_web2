@@ -1,3 +1,9 @@
+// The guest overview needs the valuation score without a Highcharts render target.
+function valuationBandSummary(stock, valTable, pricedata, type)
+{
+    return valuationBands(stock, valTable, pricedata, type, null);
+}
+
 function valuationBands(stock, valTable, pricedata, type, container, patternup, patterndown, subtitle)
 {
     var rows = pricedata.split("\n");
