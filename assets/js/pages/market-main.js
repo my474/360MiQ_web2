@@ -380,8 +380,9 @@ $(".nav-tabs a").on("shown.bs.tab", function (e) {
   history.replaceState(null, "", url.toString());
   $(e.target).tab("show");
 });
+var marketPreview = !!document.querySelector("main.research-preview");
 var initialTab = new URL(window.location).searchParams.get("tab");
-if (window.location.hash == "" && (!initialTab || initialTab == 1)) {
+if (marketPreview || (window.location.hash == "" && (!initialTab || initialTab == 1))) {
   tab1();
   tab1loaded = true;
 } else {
@@ -660,6 +661,7 @@ $(function () {
 });
 var marketOptionalTabWaiting = false;
 function openTabHash() {
+  if (marketPreview) return;
   console.log("openTabHash");
   const urlNew = new URL(window.location);
   const params = urlNew.searchParams;
@@ -4758,6 +4760,7 @@ function dayofyear(date) {
   return (day = Math.floor(diff / oneDay));
 }
 jQuery(window).load(function () {
+  if (marketPreview) return;
   if (toMap == "1" || toMap == "5" || toMap == "20") {
     if (sort == "") jQuery("html,body").animate({ scrollTop: $("#Heatmap").offset().top - 85 }, 1e3);
     else jQuery("html,body").animate({ scrollTop: 0 }, 1e3);

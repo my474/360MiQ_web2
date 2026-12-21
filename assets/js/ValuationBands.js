@@ -226,6 +226,11 @@ function valuationBands(stock, valTable, pricedata, type, container, patternup, 
         }
     }
     
+    // The stock overview uses the valuation score even without a band chart.
+    if (!container) {
+        return valuationComment(stock, type, avg, stdev, close, CurrentEPS, rangesB.concat(rangesB1), epsEstimate.length > 0);
+    }
+
     Highcharts.setOptions({
       lang: {
         thousandsSep: ','

@@ -164,6 +164,9 @@
     $miq_page_context_key = $data;
     ?>
     <?php include "./meta.php" ?>
+    <?php if (!$miq_account_user): ?>
+        <link rel="stylesheet" href="assets/css/research-preview.css?v=2">
+    <?php endif; ?>
     <meta property="og:title" content="<?php echo $exchangeName . " Market Indicators - 360MiQ.com"; ?>" />
     <meta name="description" content="<?php echo $exchangeName; ?> market indicators including breadth, sector performance, heatmaps, valuation bands and advance-decline data." />
     <meta property="og:description" content="<?php echo $exchangeName; ?> market indicators including breadth, sector performance, heatmaps, valuation bands and advance-decline data." />
@@ -370,7 +373,6 @@ html[data-theme="dark"] body.match-left-y-axis-to-labels .theme-left-y-axis-mono
 <link href="https://cdn.anychart.com/releases/v8/css/anychart-ui.min.css?hcode=c11e6e3cfefb406e8ce8d99fa8368d33" type="text/css" rel="stylesheet">
 <link href="https://cdn.anychart.com/releases/v8/fonts/css/anychart-font.min.css?hcode=c11e6e3cfefb406e8ce8d99fa8368d33" type="text/css" rel="stylesheet"-->
 <!--script src="https://code.jquery.com/jquery-3.5.1.js"></script //if dataTable weird, may need this js--> 
-<?php if ($miq_account_user): ?>
 <script>
 var marketCriticalRequests = {
     marketData: $.ajax({
@@ -383,7 +385,6 @@ var marketCriticalRequests = {
     })
 };
 </script>
-<?php endif; ?>
 <style>
 .irs {
 	font-family: Montserrat
@@ -524,9 +525,6 @@ var marketCriticalRequests = {
 </style>
 
 <?php $page = 'market'; include "./header.php" ?>
-<?php if (!$miq_account_user): ?>
-    <?php require __DIR__ . '/components/research-preview.php'; ?>
-<?php else: ?>
 
 <!--<div style="cursor: default;">
 <div id="adblockerMSG" class="container">
@@ -589,7 +587,7 @@ function adsBlocked(callback){
 }
 </script>
 </div>-->
-    <main class="page" style="cursor: default;">
+    <main class="page<?= $miq_account_user ? '' : ' research-preview' ?>"<?= $miq_account_user ? '' : ' inert' ?> style="cursor: default;">
         <section class="clean-block clean-form" style="padding: 0px 0px 30px;">
             <h1 class="sr-only"><?php echo $exchangeName." "; ?>Market Indicators - Market Breadth, Short Selling Ratio, Sector Performance, Market Heatmap, PE Band, Advance Decline Ratio</h1>
             <div id="featuredpost" class="container" style="padding: 0px 0px 0px;min-height:274px">
@@ -699,6 +697,7 @@ function adsBlocked(callback){
                                     </div>
                                 </div>
                                 
+                            <?php if ($miq_account_user): ?>
                                 <hr>
                                 <div class="text-center" style="margin: 15px 0;"><!--<a href="#"><img src="assets/img/Ad_h.png"></a>--></div>
                                 <div>
@@ -2037,6 +2036,7 @@ function adsBlocked(callback){
                                         </div>
                                     </div>
                                 </div>
+                            <?php endif; ?>
                             </div>
                             
                         </div>
@@ -2045,6 +2045,7 @@ function adsBlocked(callback){
             </div>
         </section>
     </main>
+    <?php if (!$miq_account_user) require __DIR__ . '/components/research-preview.php'; ?>
 
 <script src="https://code.highcharts.com/stock/8.2.0/highstock.js"></script>
 <script src="https://code.highcharts.com/stock/8.2.0/modules/no-data-to-display.js"></script>
@@ -2247,7 +2248,7 @@ window.__MARKET_PAGE_CONFIG = {
     "indexname": <?php echo json_encode($indexname, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
 };
 </script>
-<script src="assets/js/pages/market-main.js?v=20260930.2"></script>
+<script src="assets/js/pages/market-main.js?v=20261222.1"></script>
 <script>
 function YearlyTrendToggle(isPercent, id, Series_Name = "") {
     if (Series_Name == "")
@@ -2270,7 +2271,6 @@ function YearlyTrendToggle(isPercent, id, Series_Name = "") {
 </script>
 <script src="assets/js/price-display-page-hooks.js?v=20260624.1"></script>
 
-<?php endif; ?>
 <?php include "./footer.php" ?>
 
     <!--<script src="assets/js/jquery.min.js"></script>-->

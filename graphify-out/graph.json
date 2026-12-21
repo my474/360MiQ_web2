@@ -9,7 +9,7 @@
       "source_file": "about-us.php",
       "source_location": "L1",
       "id": "about_us_php",
-      "community": 119
+      "community": 118
     },
     {
       "label": "account.php",
@@ -377,7 +377,7 @@
       "source_file": "account_export.php",
       "source_location": "L1",
       "id": "account_export_php",
-      "community": 120
+      "community": 119
     },
     {
       "label": "account_logout.php",
@@ -385,7 +385,7 @@
       "source_file": "account_logout.php",
       "source_location": "L1",
       "id": "account_logout_php",
-      "community": 121
+      "community": 120
     },
     {
       "label": "account_settings.php",
@@ -393,7 +393,7 @@
       "source_file": "account_settings.php",
       "source_location": "L1",
       "id": "account_settings_php",
-      "community": 122
+      "community": 121
     },
     {
       "label": "account_sso.php",
@@ -513,7 +513,7 @@
       "source_file": "community.php",
       "source_location": "L1",
       "id": "community_php",
-      "community": 123
+      "community": 122
     },
     {
       "label": "community_moderation.php",
@@ -521,7 +521,7 @@
       "source_file": "community_moderation.php",
       "source_location": "L1",
       "id": "community_moderation_php",
-      "community": 124
+      "community": 123
     },
     {
       "label": "contact-us.php",
@@ -529,7 +529,7 @@
       "source_file": "contact-us.php",
       "source_location": "L1",
       "id": "contact_us_php",
-      "community": 125
+      "community": 124
     },
     {
       "label": "contact-us2.php",
@@ -537,7 +537,7 @@
       "source_file": "contact-us2.php",
       "source_location": "L1",
       "id": "contact_us2_php",
-      "community": 126
+      "community": 125
     },
     {
       "label": "db_adv_get2.php",
@@ -577,7 +577,7 @@
       "source_file": "db_autocomplete.php",
       "source_location": "L1",
       "id": "db_autocomplete_php",
-      "community": 127
+      "community": 126
     },
     {
       "label": "db_blogpost_get.php",
@@ -585,7 +585,7 @@
       "source_file": "db_blogpost_get.php",
       "source_location": "L1",
       "id": "db_blogpost_get_php",
-      "community": 128
+      "community": 127
     },
     {
       "label": "db_chartcomposer_get.php",
@@ -681,7 +681,7 @@
       "source_file": "db_featuredblogpost_get.php",
       "source_location": "L1",
       "id": "db_featuredblogpost_get_php",
-      "community": 129
+      "community": 128
     },
     {
       "label": "db_get_CCASS.php",
@@ -705,7 +705,7 @@
       "source_file": "db_get_CCASS_market.php",
       "source_location": "L1",
       "id": "db_get_ccass_market_php",
-      "community": 130
+      "community": 129
     },
     {
       "label": "db_get_HKHousing.php",
@@ -713,7 +713,7 @@
       "source_file": "db_get_HKHousing.php",
       "source_location": "L1",
       "id": "db_get_hkhousing_php",
-      "community": 131
+      "community": 130
     },
     {
       "label": "db_get_SP500_ratio.php",
@@ -721,7 +721,7 @@
       "source_file": "db_get_SP500_ratio.php",
       "source_location": "L1",
       "id": "db_get_sp500_ratio_php",
-      "community": 132
+      "community": 131
     },
     {
       "label": "db_income4Sankey_get.php",
@@ -785,7 +785,7 @@
       "source_file": "db_market_trendgauge_get.php",
       "source_location": "L1",
       "id": "db_market_trendgauge_get_php",
-      "community": 133
+      "community": 132
     },
     {
       "label": "db_news_get.php",
@@ -793,7 +793,7 @@
       "source_file": "db_news_get.php",
       "source_location": "L1",
       "id": "db_news_get_php",
-      "community": 134
+      "community": 133
     },
     {
       "label": "db_PBband_get.php",
@@ -889,7 +889,7 @@
       "source_file": "db_sectorperformance_get.php",
       "source_location": "L1",
       "id": "db_sectorperformance_get_php",
-      "community": 135
+      "community": 134
     },
     {
       "label": "db_stockinfo_get.php",
@@ -1001,7 +1001,7 @@
       "source_file": "db_top10_name_get.php",
       "source_location": "L1",
       "id": "db_top10_name_get_php",
-      "community": 136
+      "community": 135
     },
     {
       "label": "db_treemap_get.php",
@@ -1113,7 +1113,7 @@
       "source_file": "disclaimer.php",
       "source_location": "L1",
       "id": "disclaimer_php",
-      "community": 137
+      "community": 136
     },
     {
       "label": "econ.php",
@@ -1121,7 +1121,7 @@
       "source_file": "econ.php",
       "source_location": "L1",
       "id": "econ_php",
-      "community": 138
+      "community": 137
     },
     {
       "label": "error.php",
@@ -1129,7 +1129,7 @@
       "source_file": "error.php",
       "source_location": "L1",
       "id": "error_php",
-      "community": 139
+      "community": 138
     },
     {
       "label": "footer.php",
@@ -1137,7 +1137,7 @@
       "source_file": "footer.php",
       "source_location": "L1",
       "id": "footer_php",
-      "community": 140
+      "community": 139
     },
     {
       "label": "footer_fullSave.php",
@@ -1145,7 +1145,7 @@
       "source_file": "footer_fullSave.php",
       "source_location": "L1",
       "id": "footer_fullsave_php",
-      "community": 141
+      "community": 140
     },
     {
       "label": "header.php",
@@ -1153,7 +1153,7 @@
       "source_file": "header.php",
       "source_location": "L1",
       "id": "header_php",
-      "community": 142
+      "community": 141
     },
     {
       "label": "idx.php",
@@ -1161,7 +1161,7 @@
       "source_file": "idx.php",
       "source_location": "L1",
       "id": "idx_php",
-      "community": 143
+      "community": 142
     },
     {
       "label": "index.php",
@@ -1201,7 +1201,7 @@
       "source_file": "LLM_cancel_job.php",
       "source_location": "L1",
       "id": "llm_cancel_job_php",
-      "community": 144
+      "community": 143
     },
     {
       "label": "LLM_process_queue.php",
@@ -1273,7 +1273,7 @@
       "source_file": "LLM_SQLiteCreateTable.php",
       "source_location": "L1",
       "id": "llm_sqlitecreatetable_php",
-      "community": 145
+      "community": 144
     },
     {
       "label": "LLM_SQLitePrintAll.php",
@@ -1281,7 +1281,7 @@
       "source_file": "LLM_SQLitePrintAll.php",
       "source_location": "L1",
       "id": "llm_sqliteprintall_php",
-      "community": 146
+      "community": 145
     },
     {
       "label": "LLM_SQLiteTruncate.php",
@@ -1289,7 +1289,7 @@
       "source_file": "LLM_SQLiteTruncate.php",
       "source_location": "L1",
       "id": "llm_sqlitetruncate_php",
-      "community": 147
+      "community": 146
     },
     {
       "label": "LLM_status.php",
@@ -1297,7 +1297,7 @@
       "source_file": "LLM_status.php",
       "source_location": "L1",
       "id": "llm_status_php",
-      "community": 148
+      "community": 147
     },
     {
       "label": "LLM_submit.php",
@@ -1305,7 +1305,7 @@
       "source_file": "LLM_submit.php",
       "source_location": "L1",
       "id": "llm_submit_php",
-      "community": 149
+      "community": 148
     },
     {
       "label": "market.php",
@@ -1329,7 +1329,7 @@
       "source_file": "meta.php",
       "source_location": "L1",
       "id": "meta_php",
-      "community": 150
+      "community": 149
     },
     {
       "label": "mysql_vars_account.php",
@@ -1337,7 +1337,7 @@
       "source_file": "mysql_vars_account.php",
       "source_location": "L1",
       "id": "mysql_vars_account_php",
-      "community": 151
+      "community": 150
     },
     {
       "label": "ollama.php",
@@ -1369,7 +1369,7 @@
       "source_file": "privacypolicy.php",
       "source_location": "L1",
       "id": "privacypolicy_php",
-      "community": 152
+      "community": 151
     },
     {
       "label": "raceChart.php",
@@ -1377,7 +1377,7 @@
       "source_file": "raceChart.php",
       "source_location": "L1",
       "id": "racechart_php",
-      "community": 153
+      "community": 152
     },
     {
       "label": "screener.php",
@@ -1385,7 +1385,7 @@
       "source_file": "screener.php",
       "source_location": "L1",
       "id": "screener_php",
-      "community": 154
+      "community": 153
     },
     {
       "label": "service-worker.js",
@@ -1393,7 +1393,7 @@
       "source_file": "service-worker.js",
       "source_location": "L1",
       "id": "service_worker_js",
-      "community": 155
+      "community": 154
     },
     {
       "label": "stockinfo.php",
@@ -1407,7 +1407,7 @@
       "label": "HKcode()",
       "file_type": "code",
       "source_file": "stockinfo.php",
-      "source_location": "L193",
+      "source_location": "L195",
       "id": "stockinfo_hkcode",
       "community": 51
     },
@@ -1415,7 +1415,7 @@
       "label": "endsWith()",
       "file_type": "code",
       "source_file": "stockinfo.php",
-      "source_location": "L203",
+      "source_location": "L205",
       "id": "stockinfo_endswith",
       "community": 51
     },
@@ -1423,7 +1423,7 @@
       "label": "exchFn()",
       "file_type": "code",
       "source_file": "stockinfo.php",
-      "source_location": "L206",
+      "source_location": "L208",
       "id": "stockinfo_exchfn",
       "community": 51
     },
@@ -1431,7 +1431,7 @@
       "label": "mcapFn()",
       "file_type": "code",
       "source_file": "stockinfo.php",
-      "source_location": "L213",
+      "source_location": "L215",
       "id": "stockinfo_mcapfn",
       "community": 51
     },
@@ -1439,7 +1439,7 @@
       "label": "trendgauge2txt()",
       "file_type": "code",
       "source_file": "stockinfo.php",
-      "source_location": "L227",
+      "source_location": "L229",
       "id": "stockinfo_trendgauge2txt",
       "community": 51
     },
@@ -1473,7 +1473,7 @@
       "source_file": "terms.php",
       "source_location": "L1",
       "id": "terms_php",
-      "community": 156
+      "community": 155
     },
     {
       "label": "tool.php",
@@ -1481,7 +1481,7 @@
       "source_file": "tool.php",
       "source_location": "L1",
       "id": "tool_php",
-      "community": 157
+      "community": 156
     },
     {
       "label": "workspace.php",
@@ -1489,7 +1489,7 @@
       "source_file": "workspace.php",
       "source_location": "L1",
       "id": "workspace_php",
-      "community": 158
+      "community": 157
     },
     {
       "label": "writeforus.php",
@@ -1497,7 +1497,7 @@
       "source_file": "writeforus.php",
       "source_location": "L1",
       "id": "writeforus_php",
-      "community": 159
+      "community": 158
     },
     {
       "label": "youtube.php",
@@ -1505,7 +1505,7 @@
       "source_file": "youtube.php",
       "source_location": "L1",
       "id": "youtube_php",
-      "community": 160
+      "community": 159
     },
     {
       "label": "youtube_get.php",
@@ -1513,7 +1513,7 @@
       "source_file": "youtube_get.php",
       "source_location": "L1",
       "id": "youtube_get_php",
-      "community": 161
+      "community": 160
     },
     {
       "label": "auth.php",
@@ -2137,7 +2137,7 @@
       "source_file": "account\\bootstrap.php",
       "source_location": "L1",
       "id": "account_bootstrap_php",
-      "community": 162
+      "community": 161
     },
     {
       "label": "check_price_alerts.php",
@@ -2145,7 +2145,7 @@
       "source_file": "account\\check_price_alerts.php",
       "source_location": "L1",
       "id": "account_check_price_alerts_php",
-      "community": 163
+      "community": 162
     },
     {
       "label": "cleanup_rate_limits.php",
@@ -2153,7 +2153,7 @@
       "source_file": "account\\cleanup_rate_limits.php",
       "source_location": "L1",
       "id": "account_cleanup_rate_limits_php",
-      "community": 164
+      "community": 163
     },
     {
       "label": "community_sentiment.php",
@@ -2689,7 +2689,7 @@
       "source_file": "account\\process_notification_queue.php",
       "source_location": "L1",
       "id": "account_process_notification_queue_php",
-      "community": 165
+      "community": 164
     },
     {
       "label": "productivity.php",
@@ -2809,7 +2809,7 @@
       "source_file": "account\\snapshot_community_sentiment.php",
       "source_location": "L1",
       "id": "account_snapshot_community_sentiment_php",
-      "community": 166
+      "community": 165
     },
     {
       "label": "build.gradle.kts",
@@ -2817,7 +2817,7 @@
       "source_file": "android\\notification-integration\\build.gradle.kts",
       "source_location": "L1",
       "id": "android_notification_integration_build_gradle_kts",
-      "community": 167
+      "community": 166
     },
     {
       "label": "MiqFirebaseMessagingService.kt",
@@ -4241,7 +4241,7 @@
       "source_file": "assets\\js\\bubble-price-policy.js",
       "source_location": "L1",
       "id": "assets_js_bubble_price_policy_js",
-      "community": 168
+      "community": 167
     },
     {
       "label": "Bubble.js",
@@ -4345,7 +4345,7 @@
       "source_file": "assets\\js\\chatbox-runtime.test.js",
       "source_location": "L1",
       "id": "assets_js_chatbox_runtime_test_js",
-      "community": 169
+      "community": 168
     },
     {
       "label": "chatbox-sync.js",
@@ -5065,7 +5065,7 @@
       "source_file": "assets\\js\\chatbox-sync.test.js",
       "source_location": "L1",
       "id": "assets_js_chatbox_sync_test_js",
-      "community": 170
+      "community": 169
     },
     {
       "label": "community.js",
@@ -5529,7 +5529,7 @@
       "source_file": "assets\\js\\cookieconsentrun.js",
       "source_location": "L1",
       "id": "assets_js_cookieconsentrun_js",
-      "community": 171
+      "community": 170
     },
     {
       "label": "cookieconsentruna.js",
@@ -5537,7 +5537,7 @@
       "source_file": "assets\\js\\cookieconsentruna.js",
       "source_location": "L1",
       "id": "assets_js_cookieconsentruna_js",
-      "community": 172
+      "community": 171
     },
     {
       "label": "datatables.input.js",
@@ -6649,7 +6649,7 @@
       "source_file": "assets\\js\\jquery.sparkline.min.js",
       "source_location": "L1",
       "id": "assets_js_jquery_sparkline_min_js",
-      "community": 173
+      "community": 172
     },
     {
       "label": "LanguageTimezone.js",
@@ -8615,7 +8615,7 @@
       "label": "earningSurpriseChart()",
       "file_type": "code",
       "source_file": "assets\\js\\ValuationBands.js",
-      "source_location": "L1121",
+      "source_location": "L1126",
       "id": "valuationbands_earningsurprisechart",
       "community": 56
     },
@@ -8623,7 +8623,7 @@
       "label": "earningSurpriseComment()",
       "file_type": "code",
       "source_file": "assets\\js\\ValuationBands.js",
-      "source_location": "L1286",
+      "source_location": "L1291",
       "id": "valuationbands_earningsurprisecomment",
       "community": 56
     },
@@ -8631,7 +8631,7 @@
       "label": "Pxband()",
       "file_type": "code",
       "source_file": "assets\\js\\ValuationBands.js",
-      "source_location": "L1355",
+      "source_location": "L1360",
       "id": "valuationbands_pxband",
       "community": 56
     },
@@ -8639,7 +8639,7 @@
       "label": "valuationComment()",
       "file_type": "code",
       "source_file": "assets\\js\\ValuationBands.js",
-      "source_location": "L1954",
+      "source_location": "L1959",
       "id": "valuationbands_valuationcomment",
       "community": 56
     },
@@ -9039,7 +9039,7 @@
       "label": "yieldToBrowser()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_yieldtobrowser",
       "community": 25
     },
@@ -9047,7 +9047,7 @@
       "label": "stopObservingChart()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_stopobservingchart",
       "community": 25
     },
@@ -9055,7 +9055,7 @@
       "label": "markChartRenderFailed()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_markchartrenderfailed",
       "community": 25
     },
@@ -9063,7 +9063,7 @@
       "label": "enqueueChartRender()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_enqueuechartrender",
       "community": 25
     },
@@ -9071,7 +9071,7 @@
       "label": "runChartRenderQueue()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_runchartrenderqueue",
       "community": 25
     },
@@ -9079,7 +9079,7 @@
       "label": "lazyRenderChart()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_lazyrenderchart",
       "community": 25
     },
@@ -9087,7 +9087,7 @@
       "label": "tab1()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_tab1",
       "community": 25
     },
@@ -9095,7 +9095,7 @@
       "label": "openTabHash()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_opentabhash",
       "community": 25
     },
@@ -9103,7 +9103,7 @@
       "label": "datedecrypt()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_datedecrypt",
       "community": 25
     },
@@ -9111,7 +9111,7 @@
       "label": "dayofyear()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_dayofyear",
       "community": 25
     },
@@ -9119,7 +9119,7 @@
       "label": "highchartReflow()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_highchartreflow",
       "community": 25
     },
@@ -9127,7 +9127,7 @@
       "label": "returnComment()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_returncomment",
       "community": 25
     },
@@ -9135,7 +9135,7 @@
       "label": "seasonality()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_seasonality",
       "community": 25
     },
@@ -9143,7 +9143,7 @@
       "label": "YearlyTrendToggle()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "econ_main_yearlytrendtoggle",
       "community": 25
     },
@@ -9423,7 +9423,7 @@
       "label": "tab1()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L390",
+      "source_location": "L391",
       "id": "market_main_tab1",
       "community": 18
     },
@@ -9431,7 +9431,7 @@
       "label": "openTabHash()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L662",
+      "source_location": "L663",
       "id": "market_main_opentabhash",
       "community": 18
     },
@@ -9439,7 +9439,7 @@
       "label": "seasonality()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4444",
+      "source_location": "L4446",
       "id": "market_main_seasonality",
       "community": 18
     },
@@ -9447,7 +9447,7 @@
       "label": "datedecrypt()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4747",
+      "source_location": "L4749",
       "id": "market_main_datedecrypt",
       "community": 18
     },
@@ -9455,7 +9455,7 @@
       "label": "dayofyear()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4754",
+      "source_location": "L4756",
       "id": "market_main_dayofyear",
       "community": 18
     },
@@ -9463,7 +9463,7 @@
       "label": "highchartReflow()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4795",
+      "source_location": "L4798",
       "id": "market_main_highchartreflow",
       "community": 18
     },
@@ -9471,7 +9471,7 @@
       "label": "returnComment()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4807",
+      "source_location": "L4810",
       "id": "market_main_returncomment",
       "community": 18
     },
@@ -9479,7 +9479,7 @@
       "label": "CCASSComment()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4953",
+      "source_location": "L4956",
       "id": "market_main_ccasscomment",
       "community": 18
     },
@@ -9487,7 +9487,7 @@
       "label": "CCASSyearlyComment()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5129",
+      "source_location": "L5132",
       "id": "market_main_ccassyearlycomment",
       "community": 18
     },
@@ -9495,7 +9495,7 @@
       "label": "openTOOL()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5195",
+      "source_location": "L5198",
       "id": "market_main_opentool",
       "community": 18
     },
@@ -9503,7 +9503,7 @@
       "label": "YearlyTrendToggle()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5219",
+      "source_location": "L5222",
       "id": "market_main_yearlytrendtoggle",
       "community": 18
     },
@@ -9511,7 +9511,7 @@
       "label": "CCASSmonthlyCompression()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5241",
+      "source_location": "L5244",
       "id": "market_main_ccassmonthlycompression",
       "community": 18
     },
@@ -9519,7 +9519,7 @@
       "label": "formatToMonthYear()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5258",
+      "source_location": "L5261",
       "id": "market_main_formattomonthyear",
       "community": 18
     },
@@ -9527,7 +9527,7 @@
       "label": "getTopBottom10Movers()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5262",
+      "source_location": "L5265",
       "id": "market_main_gettopbottom10movers",
       "community": 18
     },
@@ -9535,7 +9535,7 @@
       "label": "getTopBottom10HighLow()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5275",
+      "source_location": "L5278",
       "id": "market_main_gettopbottom10highlow",
       "community": 18
     },
@@ -9543,7 +9543,7 @@
       "label": "getTopBottom10MA()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5300",
+      "source_location": "L5303",
       "id": "market_main_gettopbottom10ma",
       "community": 18
     },
@@ -9551,7 +9551,7 @@
       "label": "renderMovers()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5325",
+      "source_location": "L5328",
       "id": "market_main_rendermovers",
       "community": 18
     },
@@ -9559,7 +9559,7 @@
       "label": "renderMoversXY()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5391",
+      "source_location": "L5394",
       "id": "market_main_rendermoversxy",
       "community": 18
     },
@@ -9567,7 +9567,7 @@
       "label": "addWeekday()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5578",
+      "source_location": "L5581",
       "id": "market_main_addweekday",
       "community": 18
     },
@@ -10111,7 +10111,7 @@
       "label": "numberformat()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "stockinfo_main_numberformat",
       "community": 20
     },
@@ -10119,7 +10119,7 @@
       "label": "numberformatM()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "stockinfo_main_numberformatm",
       "community": 20
     },
@@ -10127,7 +10127,7 @@
       "label": "exchFn()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "stockinfo_main_exchfn",
       "community": 20
     },
@@ -10135,7 +10135,7 @@
       "label": "mcapFn()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "stockinfo_main_mcapfn",
       "community": 20
     },
@@ -10143,7 +10143,7 @@
       "label": "trendgauge2txt()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "stockinfo_main_trendgauge2txt",
       "community": 20
     },
@@ -10151,7 +10151,7 @@
       "label": "getRandomInt()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "stockinfo_main_getrandomint",
       "community": 20
     },
@@ -10159,7 +10159,7 @@
       "label": "setPriceInfoTrend()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "stockinfo_main_setpriceinfotrend",
       "community": 20
     },
@@ -10167,7 +10167,7 @@
       "label": "applyPriceInfoTheme()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "stockinfo_main_applypriceinfotheme",
       "community": 20
     },
@@ -10175,7 +10175,7 @@
       "label": "scheduleNonCriticalStockWork()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "stockinfo_main_schedulenoncriticalstockwork",
       "community": 20
     },
@@ -10183,7 +10183,7 @@
       "label": "loadPeers()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "stockinfo_main_loadpeers",
       "community": 20
     },
@@ -10191,7 +10191,7 @@
       "label": "maincontent()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "id": "stockinfo_main_maincontent",
       "community": 20
     },
@@ -10199,7 +10199,7 @@
       "label": "fscoreProfitabilityTXT()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_fscoreprofitabilitytxt",
       "community": 20
     },
@@ -10207,7 +10207,7 @@
       "label": "fscoreLiquidityTXT()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_fscoreliquiditytxt",
       "community": 20
     },
@@ -10215,7 +10215,7 @@
       "label": "fscoreEfficiencyTXT()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_fscoreefficiencytxt",
       "community": 20
     },
@@ -10223,7 +10223,7 @@
       "label": "mscoreTXT()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_mscoretxt",
       "community": 20
     },
@@ -10231,7 +10231,7 @@
       "label": "zscoreTXT()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_zscoretxt",
       "community": 20
     },
@@ -10239,7 +10239,7 @@
       "label": "rsiTXT()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_rsitxt",
       "community": 20
     },
@@ -10247,7 +10247,7 @@
       "label": "macdZeroTXT()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_macdzerotxt",
       "community": 20
     },
@@ -10255,7 +10255,7 @@
       "label": "priceDeviationChartDraw()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_pricedeviationchartdraw",
       "community": 20
     },
@@ -10263,7 +10263,7 @@
       "label": "scroll2peers()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_scroll2peers",
       "community": 20
     },
@@ -10271,7 +10271,7 @@
       "label": "openTOOL()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_opentool",
       "community": 20
     },
@@ -10279,7 +10279,7 @@
       "label": "updateColumns()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_updatecolumns",
       "community": 20
     },
@@ -10287,7 +10287,7 @@
       "label": "add_Days()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_add_days",
       "community": 20
     },
@@ -10295,7 +10295,7 @@
       "label": "dayofyear()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_dayofyear",
       "community": 20
     },
@@ -10303,7 +10303,7 @@
       "label": "YearlyTrendToggle()",
       "file_type": "code",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "id": "stockinfo_main_yearlytrendtoggle",
       "community": 20
     },
@@ -11913,7 +11913,7 @@
       "source_file": "assets\\js\\stock-chart-engine\\pine-script-worker.js",
       "source_location": "L1",
       "id": "assets_js_stock_chart_engine_pine_script_worker_js",
-      "community": 174
+      "community": 173
     },
     {
       "label": "stock-chart-engine.js",
@@ -14465,7 +14465,7 @@
       "source_file": "components\\community-pulse.php",
       "source_location": "L1",
       "id": "components_community_pulse_php",
-      "community": 175
+      "community": 174
     },
     {
       "label": "research-preview.php",
@@ -14473,15 +14473,7 @@
       "source_file": "components\\research-preview.php",
       "source_location": "L1",
       "id": "components_research_preview_php",
-      "community": 112
-    },
-    {
-      "label": "miq_research_sample()",
-      "file_type": "code",
-      "source_file": "components\\research-preview.php",
-      "source_location": "L48",
-      "id": "research_preview_miq_research_sample",
-      "community": 112
+      "community": 175
     },
     {
       "label": "stock-account-tools.php",
@@ -14497,7 +14489,7 @@
       "source_file": "tests\\account-hardening.test.js",
       "source_location": "L1",
       "id": "tests_account_hardening_test_js",
-      "community": 113
+      "community": 112
     },
     {
       "label": "read()",
@@ -14505,7 +14497,7 @@
       "source_file": "tests\\account-hardening.test.js",
       "source_location": "L8",
       "id": "account_hardening_test_read",
-      "community": 113
+      "community": 112
     },
     {
       "label": "account-session-storage.test.js",
@@ -14513,7 +14505,7 @@
       "source_file": "tests\\account-session-storage.test.js",
       "source_location": "L1",
       "id": "tests_account_session_storage_test_js",
-      "community": 114
+      "community": 113
     },
     {
       "label": "read()",
@@ -14521,7 +14513,7 @@
       "source_file": "tests\\account-session-storage.test.js",
       "source_location": "L8",
       "id": "account_session_storage_test_read",
-      "community": 114
+      "community": 113
     },
     {
       "label": "android-google-login.test.js",
@@ -14761,7 +14753,7 @@
       "source_file": "tests\\llm-bullet-format.test.js",
       "source_location": "L1",
       "id": "tests_llm_bullet_format_test_js",
-      "community": 115
+      "community": 114
     },
     {
       "label": "normalizeBulletMarkers()",
@@ -14769,7 +14761,7 @@
       "source_file": "tests\\llm-bullet-format.test.js",
       "source_location": "L13",
       "id": "llm_bullet_format_test_normalizebulletmarkers",
-      "community": 115
+      "community": 114
     },
     {
       "label": "mobile-account-menu-scroll.test.js",
@@ -14809,7 +14801,7 @@
       "source_file": "tests\\notification-context.test.js",
       "source_location": "L1",
       "id": "tests_notification_context_test_js",
-      "community": 116
+      "community": 115
     },
     {
       "label": "snapshot()",
@@ -14817,7 +14809,7 @@
       "source_file": "tests\\notification-context.test.js",
       "source_location": "L37",
       "id": "notification_context_test_snapshot",
-      "community": 116
+      "community": 115
     },
     {
       "label": "notification-system.test.js",
@@ -14881,7 +14873,7 @@
       "source_file": "tests\\recent-search-sync.test.js",
       "source_location": "L1",
       "id": "tests_recent_search_sync_test_js",
-      "community": 117
+      "community": 116
     },
     {
       "label": "read()",
@@ -14889,7 +14881,7 @@
       "source_file": "tests\\recent-search-sync.test.js",
       "source_location": "L8",
       "id": "recent_search_sync_test_read",
-      "community": 117
+      "community": 116
     },
     {
       "label": "theme-sync.test.js",
@@ -14921,7 +14913,7 @@
       "source_file": "tests\\workspace-load.test.js",
       "source_location": "L1",
       "id": "tests_workspace_load_test_js",
-      "community": 118
+      "community": 117
     },
     {
       "label": "read()",
@@ -14929,7 +14921,7 @@
       "source_file": "tests\\workspace-load.test.js",
       "source_location": "L8",
       "id": "workspace_load_test_read",
-      "community": 118
+      "community": 117
     }
   ],
   "links": [
@@ -16485,7 +16477,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "stockinfo.php",
-      "source_location": "L193",
+      "source_location": "L195",
       "weight": 1.0,
       "_src": "stockinfo_php",
       "_tgt": "stockinfo_hkcode",
@@ -16497,7 +16489,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "stockinfo.php",
-      "source_location": "L203",
+      "source_location": "L205",
       "weight": 1.0,
       "_src": "stockinfo_php",
       "_tgt": "stockinfo_endswith",
@@ -16509,7 +16501,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "stockinfo.php",
-      "source_location": "L206",
+      "source_location": "L208",
       "weight": 1.0,
       "_src": "stockinfo_php",
       "_tgt": "stockinfo_exchfn",
@@ -16521,7 +16513,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "stockinfo.php",
-      "source_location": "L213",
+      "source_location": "L215",
       "weight": 1.0,
       "_src": "stockinfo_php",
       "_tgt": "stockinfo_mcapfn",
@@ -16533,7 +16525,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "stockinfo.php",
-      "source_location": "L227",
+      "source_location": "L229",
       "weight": 1.0,
       "_src": "stockinfo_php",
       "_tgt": "stockinfo_trendgauge2txt",
@@ -38877,7 +38869,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\ValuationBands.js",
-      "source_location": "L1121",
+      "source_location": "L1126",
       "weight": 1.0,
       "_src": "assets_js_valuationbands_js",
       "_tgt": "valuationbands_earningsurprisechart",
@@ -38889,7 +38881,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\ValuationBands.js",
-      "source_location": "L1286",
+      "source_location": "L1291",
       "weight": 1.0,
       "_src": "assets_js_valuationbands_js",
       "_tgt": "valuationbands_earningsurprisecomment",
@@ -38901,7 +38893,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\ValuationBands.js",
-      "source_location": "L1355",
+      "source_location": "L1360",
       "weight": 1.0,
       "_src": "assets_js_valuationbands_js",
       "_tgt": "valuationbands_pxband",
@@ -38913,7 +38905,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\ValuationBands.js",
-      "source_location": "L1954",
+      "source_location": "L1959",
       "weight": 1.0,
       "_src": "assets_js_valuationbands_js",
       "_tgt": "valuationbands_valuationcomment",
@@ -38925,7 +38917,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\ValuationBands.js",
-      "source_location": "L1118",
+      "source_location": "L231",
       "weight": 1.0,
       "_src": "valuationbands_valuationbands",
       "_tgt": "valuationbands_valuationcomment",
@@ -38937,7 +38929,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\ValuationBands.js",
-      "source_location": "L1284",
+      "source_location": "L1289",
       "weight": 1.0,
       "_src": "valuationbands_earningsurprisechart",
       "_tgt": "valuationbands_earningsurprisecomment",
@@ -38949,7 +38941,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\ValuationBands.js",
-      "source_location": "L1952",
+      "source_location": "L1957",
       "weight": 1.0,
       "_src": "valuationbands_pxband",
       "_tgt": "valuationbands_valuationcomment",
@@ -40797,7 +40789,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_yieldtobrowser",
@@ -40809,7 +40801,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_stopobservingchart",
@@ -40821,7 +40813,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_markchartrenderfailed",
@@ -40833,7 +40825,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_enqueuechartrender",
@@ -40845,7 +40837,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_runchartrenderqueue",
@@ -40857,7 +40849,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_lazyrenderchart",
@@ -40869,7 +40861,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_tab1",
@@ -40881,7 +40873,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_opentabhash",
@@ -40893,7 +40885,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_datedecrypt",
@@ -40905,7 +40897,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_dayofyear",
@@ -40917,7 +40909,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_highchartreflow",
@@ -40929,7 +40921,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_returncomment",
@@ -40941,7 +40933,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_seasonality",
@@ -40953,7 +40945,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_econ_main_js",
       "_tgt": "econ_main_yearlytrendtoggle",
@@ -40965,7 +40957,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_runchartrenderqueue",
       "_tgt": "econ_main_yieldtobrowser",
@@ -40977,7 +40969,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_enqueuechartrender",
       "_tgt": "econ_main_stopobservingchart",
@@ -40989,7 +40981,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_runchartrenderqueue",
       "_tgt": "econ_main_markchartrenderfailed",
@@ -41001,7 +40993,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_enqueuechartrender",
       "_tgt": "econ_main_runchartrenderqueue",
@@ -41013,7 +41005,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_lazyrenderchart",
       "_tgt": "econ_main_enqueuechartrender",
@@ -41025,7 +41017,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_tab1",
       "_tgt": "econ_main_lazyrenderchart",
@@ -41037,7 +41029,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_opentabhash",
       "_tgt": "econ_main_lazyrenderchart",
@@ -41049,7 +41041,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_opentabhash",
       "_tgt": "econ_main_tab1",
@@ -41061,7 +41053,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_opentabhash",
       "_tgt": "econ_main_datedecrypt",
@@ -41073,7 +41065,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_opentabhash",
       "_tgt": "econ_main_returncomment",
@@ -41085,7 +41077,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_opentabhash",
       "_tgt": "econ_main_seasonality",
@@ -41097,7 +41089,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\econ-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "econ_main_seasonality",
       "_tgt": "econ_main_dayofyear",
@@ -41625,7 +41617,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L390",
+      "source_location": "L391",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_tab1",
@@ -41637,7 +41629,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L662",
+      "source_location": "L663",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_opentabhash",
@@ -41649,7 +41641,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4444",
+      "source_location": "L4446",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_seasonality",
@@ -41661,7 +41653,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4747",
+      "source_location": "L4749",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_datedecrypt",
@@ -41673,7 +41665,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4754",
+      "source_location": "L4756",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_dayofyear",
@@ -41685,7 +41677,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4795",
+      "source_location": "L4798",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_highchartreflow",
@@ -41697,7 +41689,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4807",
+      "source_location": "L4810",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_returncomment",
@@ -41709,7 +41701,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4953",
+      "source_location": "L4956",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_ccasscomment",
@@ -41721,7 +41713,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5129",
+      "source_location": "L5132",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_ccassyearlycomment",
@@ -41733,7 +41725,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5195",
+      "source_location": "L5198",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_opentool",
@@ -41745,7 +41737,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5219",
+      "source_location": "L5222",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_yearlytrendtoggle",
@@ -41757,7 +41749,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5241",
+      "source_location": "L5244",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_ccassmonthlycompression",
@@ -41769,7 +41761,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5258",
+      "source_location": "L5261",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_formattomonthyear",
@@ -41781,7 +41773,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5262",
+      "source_location": "L5265",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_gettopbottom10movers",
@@ -41793,7 +41785,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5275",
+      "source_location": "L5278",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_gettopbottom10highlow",
@@ -41805,7 +41797,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5300",
+      "source_location": "L5303",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_gettopbottom10ma",
@@ -41817,7 +41809,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5325",
+      "source_location": "L5328",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_rendermovers",
@@ -41829,7 +41821,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5391",
+      "source_location": "L5394",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_rendermoversxy",
@@ -41841,7 +41833,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5578",
+      "source_location": "L5581",
       "weight": 1.0,
       "_src": "assets_js_pages_market_main_js",
       "_tgt": "market_main_addweekday",
@@ -41853,7 +41845,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4455",
+      "source_location": "L4457",
       "weight": 1.0,
       "_src": "market_main_seasonality",
       "_tgt": "market_main_marketindexdisplayname",
@@ -41865,7 +41857,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4808",
+      "source_location": "L4811",
       "weight": 1.0,
       "_src": "market_main_returncomment",
       "_tgt": "market_main_marketindexdisplayname",
@@ -41889,7 +41881,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L496",
+      "source_location": "L497",
       "weight": 1.0,
       "_src": "market_main_tab1",
       "_tgt": "market_main_yieldtobrowser",
@@ -41949,7 +41941,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L497",
+      "source_location": "L498",
       "weight": 1.0,
       "_src": "market_main_tab1",
       "_tgt": "market_main_lazyrenderchart",
@@ -41961,7 +41953,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L2454",
+      "source_location": "L2456",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_lazyrenderchart",
@@ -42033,7 +42025,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L766",
+      "source_location": "L768",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_tab1",
@@ -42045,7 +42037,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L1066",
+      "source_location": "L1068",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_gettopbottom10movers",
@@ -42057,7 +42049,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L1069",
+      "source_location": "L1071",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_rendermovers",
@@ -42069,7 +42061,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L1072",
+      "source_location": "L1074",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_gettopbottom10highlow",
@@ -42081,7 +42073,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L1073",
+      "source_location": "L1075",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_gettopbottom10ma",
@@ -42093,7 +42085,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L1075",
+      "source_location": "L1077",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_rendermoversxy",
@@ -42105,7 +42097,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L1680",
+      "source_location": "L1682",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_returncomment",
@@ -42117,7 +42109,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L1794",
+      "source_location": "L1796",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_seasonality",
@@ -42129,7 +42121,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L1846",
+      "source_location": "L1848",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_dayofyear",
@@ -42141,7 +42133,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L1909",
+      "source_location": "L1911",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_ccasscomment",
@@ -42153,7 +42145,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L1933",
+      "source_location": "L1935",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_ccassmonthlycompression",
@@ -42165,7 +42157,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L2160",
+      "source_location": "L2162",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_ccassyearlycomment",
@@ -42177,7 +42169,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L2603",
+      "source_location": "L2605",
       "weight": 1.0,
       "_src": "market_main_opentabhash",
       "_tgt": "market_main_datedecrypt",
@@ -42189,7 +42181,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L4466",
+      "source_location": "L4468",
       "weight": 1.0,
       "_src": "market_main_seasonality",
       "_tgt": "market_main_dayofyear",
@@ -42201,7 +42193,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5045",
+      "source_location": "L5048",
       "weight": 1.0,
       "_src": "market_main_ccasscomment",
       "_tgt": "market_main_formattomonthyear",
@@ -42213,7 +42205,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5331",
+      "source_location": "L5334",
       "weight": 1.0,
       "_src": "market_main_rendermovers",
       "_tgt": "market_main_addweekday",
@@ -42225,7 +42217,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\market-main.js",
-      "source_location": "L5432",
+      "source_location": "L5435",
       "weight": 1.0,
       "_src": "market_main_rendermoversxy",
       "_tgt": "market_main_addweekday",
@@ -44325,7 +44317,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_numberformat",
@@ -44337,7 +44329,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_numberformatm",
@@ -44349,7 +44341,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_exchfn",
@@ -44361,7 +44353,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_mcapfn",
@@ -44373,7 +44365,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_trendgauge2txt",
@@ -44385,7 +44377,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_getrandomint",
@@ -44397,7 +44389,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_setpriceinfotrend",
@@ -44409,7 +44401,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_applypriceinfotheme",
@@ -44421,7 +44413,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_schedulenoncriticalstockwork",
@@ -44433,7 +44425,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_loadpeers",
@@ -44445,7 +44437,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_maincontent",
@@ -44457,7 +44449,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_fscoreprofitabilitytxt",
@@ -44469,7 +44461,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_fscoreliquiditytxt",
@@ -44481,7 +44473,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_fscoreefficiencytxt",
@@ -44493,7 +44485,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_mscoretxt",
@@ -44505,7 +44497,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_zscoretxt",
@@ -44517,7 +44509,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_rsitxt",
@@ -44529,7 +44521,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_macdzerotxt",
@@ -44541,7 +44533,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_pricedeviationchartdraw",
@@ -44553,7 +44545,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_scroll2peers",
@@ -44565,7 +44557,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_opentool",
@@ -44577,7 +44569,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_updatecolumns",
@@ -44589,7 +44581,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_add_days",
@@ -44601,7 +44593,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_dayofyear",
@@ -44613,7 +44605,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "assets_js_pages_stockinfo_main_js",
       "_tgt": "stockinfo_main_yearlytrendtoggle",
@@ -44625,7 +44617,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "stockinfo_main_fscoreprofitabilitytxt",
       "_tgt": "stockinfo_main_numberformatm",
@@ -44637,7 +44629,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_exchfn",
@@ -44649,7 +44641,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_mcapfn",
@@ -44661,7 +44653,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_trendgauge2txt",
@@ -44673,7 +44665,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "stockinfo_main_setpriceinfotrend",
       "_tgt": "stockinfo_main_applypriceinfotheme",
@@ -44685,7 +44677,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_setpriceinfotrend",
@@ -44697,7 +44689,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_schedulenoncriticalstockwork",
@@ -44709,7 +44701,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_add_days",
@@ -44721,7 +44713,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L6",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_updatecolumns",
@@ -44733,7 +44725,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L6",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_macdzerotxt",
@@ -44745,7 +44737,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L6",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_rsitxt",
@@ -44757,7 +44749,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L6",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_dayofyear",
@@ -44769,7 +44761,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_fscoreprofitabilitytxt",
@@ -44781,7 +44773,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_fscoreliquiditytxt",
@@ -44793,7 +44785,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_fscoreefficiencytxt",
@@ -44805,7 +44797,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_zscoretxt",
@@ -44817,7 +44809,7 @@
       "relation": "calls",
       "confidence": "EXTRACTED",
       "source_file": "assets\\js\\pages\\stockinfo-main.js",
-      "source_location": "L1",
+      "source_location": "L8",
       "weight": 1.0,
       "_src": "stockinfo_main_maincontent",
       "_tgt": "stockinfo_main_mscoretxt",
@@ -58419,18 +58411,6 @@
       "_tgt": "stock_chart_engine_test_drawingpointforscreen",
       "source": "stock_chart_engine_test_drawingpointforscreen",
       "target": "stock_chart_engine_test_renderpricenotedirection",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "components\\research-preview.php",
-      "source_location": "L48",
-      "weight": 1.0,
-      "_src": "components_research_preview_php",
-      "_tgt": "research_preview_miq_research_sample",
-      "source": "components_research_preview_php",
-      "target": "research_preview_miq_research_sample",
       "confidence_score": 1.0
     },
     {

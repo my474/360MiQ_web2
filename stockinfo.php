@@ -126,6 +126,8 @@
             $line = $marketcap.'_'. $exchange.'_'. $name_tc.'_'. $name_en.'_'. $boardlot.'_'. $shortsell_eligible.'_'. $stock_options.'_'. $stock_futures.'_'. $marketcap_percentile.'_'.$eps.'_'.$pe.'_'.$currency1.'_'.$isIEX.'_'.$code.'_'.$value;
         }
 
+        mysqli_close($connection);
+
         if ($line != "")
         {
             $fields = explode("_", $line);
@@ -261,6 +263,9 @@ function trendgauge2txt($stockcode, $trendvalue) {
     $miq_page_context_key = $stockcode;
     ?>
     <?php include "./meta.php" ?>
+    <?php if (!$miq_account_user): ?>
+        <link rel="stylesheet" href="assets/css/research-preview.css?v=2">
+    <?php endif; ?>
 
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/png" sizes="16x15" href="assets/img/360Logo_16.png">
@@ -815,10 +820,6 @@ a:hover.sectorperformance {
 </style>
 
 <?php $page = 'stockinfo'; include "./header.php" ?>
-<?php if (!$miq_account_user): ?>
-    <?php require __DIR__ . '/components/research-preview.php'; ?>
-<?php else: ?>
-    <?php mysqli_close($connection); ?>
 
 <!--<div style="cursor: default;">
 <div id="adblockerMSG" class="container">
@@ -881,7 +882,7 @@ function adsBlocked(callback){
 }
 </script>
 </div>-->
-    <main class="page">
+    <main class="page<?= $miq_account_user ? '' : ' research-preview' ?>"<?= $miq_account_user ? '' : ' inert' ?>>
         <section class="clean-block about-us" style="padding:0"><div class="container" style="padding:30px 0 0;">
     <!--div class="block-heading">
         <h2 class="text-info">About Us<a/h2>
@@ -1066,6 +1067,7 @@ function adsBlocked(callback){
 
 </div></div></div>
 </section>
+    <?php if ($miq_account_user): ?>
     <div class="container miq-stock-tools-placement">
         <?php include __DIR__ . '/components/stock-account-tools.php'; ?>
     </div>
@@ -1903,7 +1905,9 @@ function adsBlocked(callback){
                 </div>
             </div>
         </div>
+    <?php endif; ?>
     </main>
+    <?php if (!$miq_account_user) require __DIR__ . '/components/research-preview.php'; ?>
     <p></p>
 
 <script>
@@ -2016,8 +2020,8 @@ window.__STOCKINFO_PAGE_CONFIG = {
     "name_tc": <?php echo json_encode(isset($name_tc) ? $name_tc : '', JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
 };
 </script>
-<script src="assets/js/ValuationBands.js?v=20260625.1"></script>
-<script src="assets/js/pages/stockinfo-main.js?v=20260619.2"></script>
+<script src="assets/js/ValuationBands.js?v=20261222.1"></script>
+<script src="assets/js/pages/stockinfo-main.js?v=20261222.1"></script>
 <script src="assets/js/stock-account-tools.js?v=20260806.2" defer></script>
 <script>
 (function () {
@@ -2074,7 +2078,6 @@ document.querySelectorAll('.mirrorscan-stockcode').forEach(function (element) {
 });
 </script>
 
-<?php endif; ?>
 <?php include "./footer.php" ?>
 
     <!--<script src="assets/js/jquery.min.js"></script>-->

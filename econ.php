@@ -26,6 +26,9 @@
 
 <head>
     <?php include "./meta.php" ?>
+    <?php if (!$miq_account_user): ?>
+        <link rel="stylesheet" href="assets/css/research-preview.css?v=2">
+    <?php endif; ?>
     <meta property="og:title" content="<?php echo $exchangeName . " Econ Indicators - 360MiQ.com"; ?>" />
     <meta name="description" content="Track <?php echo $exchangeName; ?> economic indicators for labor, growth, inflation, interest rates, trade, government finance and housing." />
     <meta property="og:description" content="Track <?php echo $exchangeName; ?> economic indicators for labor, growth, inflation, interest rates, trade, government finance and housing." />
@@ -102,7 +105,6 @@ html[data-theme="dark"] body.match-left-y-axis-to-labels .theme-left-y-axis-mono
 <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.0/jquery.min.js"></script>
 <script src="assets/js/Utils.js"></script>
 <!--script src="https://code.jquery.com/jquery-3.5.1.js"></script //if dataTable weird, may need this js--> 
-<?php if ($miq_account_user): ?>
 <script>
 var econCriticalRequests = {
     labor: $.ajax({
@@ -111,7 +113,6 @@ var econCriticalRequests = {
     })
 };
 </script>
-<?php endif; ?>
 <style>
 .irs {
 	font-family: Montserrat
@@ -264,9 +265,6 @@ var econCriticalRequests = {
 </style>
 
 <?php $page = 'econ'; include "./header.php" ?>
-<?php if (!$miq_account_user): ?>
-    <?php require __DIR__ . '/components/research-preview.php'; ?>
-<?php else: ?>
 
 <!--<div style="cursor: default;">
 <div id="adblockerMSG" class="container">
@@ -329,7 +327,7 @@ function adsBlocked(callback){
 }
 </script>
 </div>-->
-    <main class="page" style="cursor: default;">
+    <main class="page<?= $miq_account_user ? '' : ' research-preview econ-preview' ?>"<?= $miq_account_user ? '' : ' inert' ?> style="cursor: default;">
         <section class="clean-block clean-form" style="padding: 0px 0px 30px;">
             <h1 class="sr-only"><?php echo $exchangeName . " "; ?>Econ Indicators - Labor, Growth, Inflation, Interest Rate, Consumer & Business, Gov Finance, Trade, Housing</h1>
             <div class="container" style="padding: 30px 0px 0px;">
@@ -373,6 +371,7 @@ function adsBlocked(callback){
                                     </div>
                                 </div>
 
+                            <?php if ($miq_account_user): ?>
                                 <hr>
                                 <div class="text-center" style="margin: 15px 0;"><!--<a href="#"><img src="assets/img/Ad_h.png"></a>--></div>
                                 <div>
@@ -1000,6 +999,7 @@ function adsBlocked(callback){
                                     <h6 class="card-title" id="monthlytabletitle1920">Monthly Return %</h6>
                                     <table id="monthlytable1920" class="display" width="99%" style="margin:0 auto;padding: 0px 15px 15px 15px"></table>
                                 </div>
+                            <?php endif; ?>
                             </div>
                             
                         </div>
@@ -1008,6 +1008,7 @@ function adsBlocked(callback){
             </div>
         </section>
     </main>
+    <?php if (!$miq_account_user) require __DIR__ . '/components/research-preview.php'; ?>
 
 <script src="https://code.highcharts.com/stock/8.2.0/highstock.js"></script>
 <script src="https://code.highcharts.com/stock/8.2.0/modules/no-data-to-display.js"></script>
@@ -1080,9 +1081,8 @@ window.__ECON_PAGE_CONFIG = {
     "indexname": <?php echo json_encode($indexname, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
 };
 </script>
-<script src="assets/js/pages/econ-main.js?v=20260619.2"></script>
+<script src="assets/js/pages/econ-main.js?v=20261222.1"></script>
 
-<?php endif; ?>
 <?php include "./footer.php" ?>
 
     <!--<script src="assets/js/jquery.min.js"></script>-->

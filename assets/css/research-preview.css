@@ -1,77 +1,35 @@
-.research-preview {
-    --research-accent: #393285;
-    --research-line: #086cb2;
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 100px 20px 52px;
-    color: var(--text-primary);
-    text-align: center;
-    overflow-wrap: anywhere;
+/* Clip the original page in place. Keep the account links and footer outside the mask. */
+main.page.research-preview {
+    max-height: clamp(300px, 57vh, 540px);
+    max-height: clamp(300px, 57svh, 540px);
+    overflow: hidden;
+    overflow: clip;
+    display: flow-root;
+    pointer-events: none;
+    -webkit-mask-image: linear-gradient(black 69%, transparent);
+    mask-image: linear-gradient(black 69%, transparent);
 }
 
-[data-theme="dark"] .research-preview {
+.research-access {
+    --research-accent: #393285;
+    --research-line: #086cb2;
+    margin: 6px auto 0;
+    max-width: 600px;
+    padding: 0 20px 52px;
+    text-align: center;
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .research-access {
     --research-accent: #bcb6ff;
     --research-line: #75c8ff;
 }
 
-.research-preview h1,
 .research-access h2 {
     margin: 0;
     font-size: clamp(1.25rem, 2.4vw, 1.75rem);
     font-weight: 700;
     line-height: 1.25;
-}
-
-.research-sample {
-    margin-top: 22px;
-    padding: 24px 28px 0;
-    border: 1px solid var(--border-color);
-    border-radius: 12px;
-    background: var(--bg-card);
-    text-align: left;
-    -webkit-mask-image: linear-gradient(black 59%, transparent);
-    mask-image: linear-gradient(black 59%, transparent);
-}
-
-.research-sample h2 {
-    font-size: 1rem;
-    font-weight: 600;
-    margin: 0;
-}
-
-.research-reading {
-    display: flex;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 0 15px;
-    margin: 6px 0;
-    color: var(--text-secondary);
-    font-size: .8125rem;
-    font-variant-numeric: tabular-nums;
-}
-
-.research-reading strong {
-    color: var(--text-primary);
-    font-size: 1.75rem;
-}
-
-/* Keep the metric legible above the fade and the account choices within reach. */
-.research-sample svg {
-    display: block;
-    width: 100%;
-    height: clamp(140px, 28vh, 300px);
-    height: clamp(140px, 28svh, 300px);
-    color: var(--research-line);
-}
-
-.research-sample p {
-    padding: 30px 0 68px;
-    margin: 0;
-}
-
-.research-access {
-    margin: 6px auto 0;
-    max-width: 560px;
 }
 
 .research-access p {
@@ -115,19 +73,23 @@
     outline-offset: 3px;
 }
 
-@media (max-width: 600px) {
-    .research-preview { padding: 100px 14px 74px; }
-    .research-sample { margin-top: 14px; padding: 16px 14px 0; }
-    .research-sample svg { height: clamp(120px, 21vh, 188px); height: clamp(120px, 21svh, 188px); }
+@media (max-width: 639px) {
+    main.page.research-preview {
+        max-height: clamp(285px, 51vh, 455px);
+        max-height: clamp(285px, 51svh, 455px);
+    }
+    .research-access { padding: 0 14px 74px; }
     .research-access p { font-size: .9375rem; margin-bottom: 16px; }
     .research-actions { gap: 8px; }
     .research-actions a { padding: 10px 14px; font-size: .9375rem; }
 }
 
-/* Let a wrapped search bar reserve its actual height on narrow screens. */
-@supports selector(body:has(main)) {
-    body:has(.research-preview) .clean-navbar.fixed-top { position: sticky; }
-    .research-preview { padding-top: 18px; }
+/* Allow for the extra lines of economic indicator tabs on taller phones. */
+@media (max-width: 639px) and (min-height: 768px) {
+    main.page.research-preview.econ-preview {
+        max-height: clamp(390px, 100vh - 295px, 550px);
+        max-height: clamp(390px, 100svh - 295px, 550px);
+    }
 }
 
 @media (max-width: 360px) {
@@ -136,16 +98,10 @@
         max-width: 104px !important;
         padding-inline: 5px;
     }
-    .research-preview { padding-left: 10px; padding-right: 10px; }
-    .research-actions a { padding-inline: 10px; }
-    .research-reading { gap: 0 8px; font-size: .75rem; }
-    .research-reading strong { font-size: 1.375rem; }
 }
 
 @media (max-width: 639px) and (max-height: 710px) {
-    .research-preview h1, .research-access h2 { font-size: 1.125rem; }
-    .research-sample { padding-top: 12px; margin-top: 10px; }
-    .research-sample svg { height: clamp(88px, 16vh, 112px); }
+    .research-access h2 { font-size: 1.125rem; }
     .research-access p { display: none; }
     .research-actions { margin-top: 14px; }
 }
