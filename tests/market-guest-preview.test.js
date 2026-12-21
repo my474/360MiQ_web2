@@ -28,7 +28,7 @@ for (const width of [390, 1440]) {
       document: {
         documentElement: { clientWidth: width },
         getElementById: id => elements[id] || null,
-        querySelector: selector => selector === 'main.research-preview' ? {} : null,
+        querySelector: selector => selector === 'main.indicator-preview' ? {} : null,
         querySelectorAll: () => [],
       },
       $: jquery, jQuery: jquery,

@@ -327,13 +327,14 @@ function adsBlocked(callback){
 }
 </script>
 </div>-->
-    <main class="page<?= $miq_account_user ? '' : ' research-preview indicator-preview' ?>"<?= $miq_account_user ? '' : ' inert' ?> style="cursor: default;">
+    <main class="page<?= $miq_account_user ? '' : ' indicator-preview' ?>" style="cursor: default;">
         <section class="clean-block clean-form" style="padding: 0px 0px 30px;">
             <h1 class="sr-only"><?php echo $exchangeName . " "; ?>Econ Indicators - Labor, Growth, Inflation, Interest Rate, Consumer & Business, Gov Finance, Trade, Housing</h1>
             <div class="container" style="padding: 30px 0px 0px;">
                 <div class="indicator-title" style="text-align:center;font-size:1.7rem;font-weight:500;margin: 70px 0 0;"><?php echo $exchangeName." "; ?>Econ Indicators</div>
                 <div class="card clean-card text-center container" style="margin: 0px 0 0;padding-right:0;padding-left:0">
                     <div class="panel panel-default" style="margin: 5px 0 0;">
+                        <?php if ($miq_account_user): ?>
                         <ul class="nav nav-tabs panel-heading not-selectable">
                             <li class="nav-item"><a class="nav-link active mynav-link" role="tab" data-toggle="tab" href="#tab-1">Labor</a></li>
                             <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-2">Growth</a></li>
@@ -345,10 +346,11 @@ function adsBlocked(callback){
                             <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-8">Trade</a></li>
                             <li class="nav-item" <?php if ($country != "US") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-9">Gold</a></li>
                         </ul>
+                        <?php endif; ?>
                         <div class="tab-content panel-body">
                             <div class="tab-pane active" role="tabpanel" id="tab-1">
                                 <h2 style="text-align:center; margin:15px 0;"><?php echo $exchangeName." ";?>Labor Market</h2>
-                                <div class="first-indicator-chart" data-country="<?= $country ?>">
+                                <div data-country="<?= $country ?>">
                                     <!--<div id="loader-icon" style="padding:100px"><img src="assets/img/LoaderIcon.gif" /></div>-->
                                     <div id="loader-icon" style="margin:150px 150px 0px;" class="spinner-border text-warning" role="status">
                                       <span class="sr-only">Loading...</span>

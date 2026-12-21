@@ -383,7 +383,7 @@ $(".nav-tabs a").on("shown.bs.tab", function (e) {
   history.replaceState(null, "", url.toString());
   $(e.target).tab("show");
 });
-var marketPreview = !!document.querySelector("main.research-preview");
+var marketPreview = !!document.querySelector("main.indicator-preview");
 var initialTab = new URL(window.location).searchParams.get("tab");
 if (marketPreview || (window.location.hash == "" && (!initialTab || initialTab == 1))) {
   tab1();

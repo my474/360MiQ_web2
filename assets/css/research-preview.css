@@ -1,4 +1,4 @@
-/* Clip the original page in place. Keep the account links and footer outside the mask. */
+/* Only Stock Info clips the overview. The first Market and Econ charts stay interactive. */
 main.page.research-preview {
     max-height: clamp(300px, 57vh, 540px);
     max-height: clamp(300px, 57svh, 540px);
@@ -84,14 +84,6 @@ main.page.research-preview {
     .research-actions a { padding: 10px 14px; font-size: .9375rem; }
 }
 
-/* Anchor the fade to the first plot, independent of the height of the tabs.
-   Clip its wrapper so Highstock still lays out the original 525px chart. */
-main.page.research-preview.indicator-preview {
-    max-height: none;
-    -webkit-mask-image: linear-gradient(black calc(100% - 96px), transparent);
-    mask-image: linear-gradient(black calc(100% - 96px), transparent);
-}
-
 .indicator-preview .clean-form {
     padding-bottom: 0 !important;
 }
@@ -100,14 +92,8 @@ main.page.research-preview.indicator-preview {
     margin-bottom: 0;
 }
 
-.indicator-preview .first-indicator-chart {
-    height: 300px;
-    overflow: hidden;
-    overflow: clip;
-}
-
-.indicator-preview .first-indicator-chart + .chartNote {
-    display: none;
+.indicator-preview + .research-access {
+    margin-top: 28px;
 }
 
 .indicator-preview + .research-access p {
@@ -117,17 +103,6 @@ main.page.research-preview.indicator-preview {
 @media (max-width: 639px) {
     .indicator-preview .indicator-title {
         font-size: 1.2rem !important;
-    }
-    .indicator-preview .nav-tabs {
-        flex-wrap: nowrap;
-        white-space: nowrap;
-        overflow: hidden;
-        -webkit-mask-image: linear-gradient(90deg, black 86%, transparent);
-        mask-image: linear-gradient(90deg, black 86%, transparent);
-    }
-    .indicator-preview .nav-tabs .nav-link {
-        padding: 5px 9px;
-        font-size: .875rem;
     }
     .indicator-preview .tab-pane > h2 {
         margin: 9px 0 !important;
@@ -139,13 +114,7 @@ main.page.research-preview.indicator-preview {
     .indicator-preview + .research-access .research-actions { margin-top: 12px; }
 }
 
-@media (max-width: 639px) and (max-height: 750px) {
-    .indicator-preview .tab-pane > h2 { display: none; }
-    .indicator-preview .first-indicator-chart { height: 282px; }
-}
-
 @media (max-width: 639px) and (max-height: 670px) {
-    .indicator-preview .nav-tabs { display: none; }
     .indicator-preview .clean-form > .container { padding-top: 18px !important; }
 }
 
@@ -170,8 +139,8 @@ main.page.research-preview.indicator-preview {
 }
 
 @media (max-width: 360px) {
-    body:has(.research-preview) .clean-navbar .navbar-brand img { width: 46px; }
-    body:has(.research-preview) .clean-navbar #autocomplete {
+    body:has(.research-preview, .indicator-preview) .clean-navbar .navbar-brand img { width: 46px; }
+    body:has(.research-preview, .indicator-preview) .clean-navbar #autocomplete {
         max-width: 104px !important;
         padding-inline: 5px;
     }

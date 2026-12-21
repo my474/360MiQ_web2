@@ -589,7 +589,7 @@ function adsBlocked(callback){
 }
 </script>
 </div>-->
-    <main class="page<?= $miq_account_user ? '' : ' research-preview indicator-preview' ?>"<?= $miq_account_user ? '' : ' inert' ?> style="cursor: default;">
+    <main class="page<?= $miq_account_user ? '' : ' indicator-preview' ?>" style="cursor: default;">
         <section class="clean-block clean-form" style="padding: 0px 0px 30px;">
             <h1 class="sr-only"><?php echo $exchangeName." "; ?>Market Indicators - Market Breadth, Short Selling Ratio, Sector Performance, Market Heatmap, PE Band, Advance Decline Ratio</h1>
             <?php if ($miq_account_user): ?>
@@ -632,6 +632,7 @@ function adsBlocked(callback){
                 <?php endif; ?>
                 <div class="card clean-card text-center container" style="padding-right:0;padding-left:0">
                     <div class="panel panel-default" style="margin: 5px 0 0;">
+                        <?php if ($miq_account_user): ?>
                         <ul class="nav nav-tabs panel-heading not-selectable">
                             <li class="nav-item"><a class="nav-link active mynav-link" role="tab" data-toggle="tab" href="#tab-1">Market Breadth&nbsp;<span class="help-tip mytooltip" data-tooltip="Market breadth refers to how many stocks fulfill a given condition (eg. Close > MA50). A benchmark index may fulfill a condition while less than half the stocks do. This would be a warning sign that the market is not as strong."></span></a></li>
                             <li class="nav-item" <?php if ($data != "HKEX" && $data != "SHSE" && $data != "SZSE" && $data != "NYSE" && $data != "NASDAQ") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-2"><?php if ($short_Margin == "SZSEShortMargin" || $short_Margin == "SHSEShortMargin") echo "Short Selling & Margin Debt"; else if ($short_Margin == "HKEXShortSelling") echo "Short Selling Ratio"; else echo "Margin Debt"; ?></a></li>
@@ -648,6 +649,7 @@ function adsBlocked(callback){
                             <li class="nav-item" <?php if ($data != "NYSE" && $data != "NASDAQ") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-13">S&P 100 Constituents</a></li>
                             <li class="nav-item" <?php if ($data != "NYSE" && $data != "NASDAQ") echo " style='display: none'"; ?>><a class="nav-link mynav-link" role="tab" data-toggle="tab" href="#tab-14">Nasdaq 100 Constituents</a></li>
                         </ul>
+                        <?php endif; ?>
                         <div class="tab-content panel-body">
                             <div class="tab-pane active" role="tabpanel" id="tab-1">
                                 
@@ -674,7 +676,7 @@ function adsBlocked(callback){
             
                                 <?php endif; ?>
                                 <h2 style="text-align:center; margin:15px 0;"><?php echo $exchangeName." ";?> Market Breadth</h2>
-                                <div class="first-indicator-chart">
+                                <div>
                                     <!--<div id="loader-icon" style="padding:100px"><img src="assets/img/LoaderIcon.gif" /></div>-->
                                     <div id="loader-icon" style="margin:150px 150px 0px;" class="spinner-border text-warning" role="status">
                                       <span class="sr-only">Loading...</span>
