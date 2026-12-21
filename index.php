@@ -1784,7 +1784,7 @@ function adsBlocked(callback){
                         { "s": "OANDA:NAS100USD" },
                         { "s": "FOREXCOM:DJI" },
                         { "s": "OANDA:UK100GBP" },
-                        { "s": "ASX:XJO" },
+                        { "s": "IG:ASX" },
                         { "s": "WHSELFINVEST:JAPAN225CFD" },
                         { "s": "FOREXCOM:HKXHKD" },
                         { "s": "OANDA:CN50USD" }

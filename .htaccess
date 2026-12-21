@@ -2,8 +2,20 @@
     AddHandler application/x-httpd-ea-php73 .php .php7 .phtml
 </IfModule>
 
+SetEnv SHOW_STOCK_INDEX_PRICES false
+SetEnv GOOGLE_CLIENT_ID 735181786268-s7n2c9fdg268labp2estg8au267c3m0r.apps.googleusercontent.com
+
 # Set to false to hide and disable Community Pulse and Community Ideas.
-SetEnv MIQ_COMMUNITY_ENABLED true
+SetEnv MIQ_COMMUNITY_ENABLED false
+
+# Firebase public web configuration
+SetEnv FCM_PROJECT_ID "miq-f2c12"
+SetEnv FCM_WEB_API_KEY "AIzaSyB_Gj4GV4OEJ2JVIUwpXoUTCDqmlxzpw5w"
+SetEnv FCM_WEB_AUTH_DOMAIN "miq-f2c12.firebaseapp.com"
+SetEnv FCM_WEB_STORAGE_BUCKET "miq-f2c12.firebasestorage.app"
+SetEnv FCM_WEB_MESSAGING_SENDER_ID "906084164581"
+SetEnv FCM_WEB_APP_ID "1:906084164581:web:8325ab134ed188f01e850c"
+SetEnv FCM_WEB_VAPID_KEY "BH_W6bj1BYO14ViP0aDN44fPovObfah0ib9r5f6QVI-k8a5EySyB-KPa9tEevXK0OaDUfb0ZHgfF_qKydmeKX3Y"
 
 Options -Indexes
 

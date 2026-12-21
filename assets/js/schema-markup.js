@@ -565,6 +565,7 @@
             "creator": { "@id": siteUrl + "/#organization" },
             "publisher": { "@id": siteUrl + "/#organization" },
             "isAccessibleForFree": true,
+			"license": siteUrl + "/terms",
             "spatialCoverage": spatialCoverage,
             "keywords": route === "econ" ? "economic indicators, macroeconomics, time series" : "stock market, rankings, technical analysis, financial charts",
             "variableMeasured": variables,

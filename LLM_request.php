@@ -1,12 +1,12 @@
 <?php
-    if (!isset($_SERVER["HTTP_X_REQUESTED_WITH"]) ||
+    if (!isset($_SERVER["HTTP_X_REQUESTED_WITH"]) || 
         (empty($_SERVER["HTTP_X_REQUESTED_WITH"]) && $_SERVER["HTTP_X_REQUESTED_WITH"] != "XMLHttpRequest")) {
         if (realpath($_SERVER["SCRIPT_FILENAME"]) == __FILE__) { // direct access denied
             header("Location: /");
             exit;
         }
     }
-
+    
     $browser = isset($_SERVER['HTTP_USER_AGENT']) ? $_SERVER['HTTP_USER_AGENT'] : '';
     $referer = isset($_SERVER['HTTP_REFERER']) ? $_SERVER['HTTP_REFERER'] : '';
     if (strpos($referer, 'https://360miq.com') === 0 ||
@@ -14,18 +14,18 @@
         strpos($referer, 'https://aamiq.com') === 0 ||
         strpos($referer, 'https://www.aamiq.com') === 0 ||
         ((strpos($browser, 'PaleMoon') !== false || strpos($browser, 'Firefox') !== false) && $referer == '')) // Palemoon, WaterFox, SeaMonkey has no referer
-    {
+    {  
         include '/home2/aamiqcom/cronjobs/email.php';
-
+        
         header('Content-Type: application/json');
-
+        
         $payload = $_POST['payload'] ?? '';
         $isSearch = $_POST['isSearch'] ?? '';
         $rawStockdata = $_POST['stockdata'] ?? '{}';
 
         // Decode to associative array
         $stockdata = json_decode($rawStockdata, true);
-
+        
         // Access values
         $code = $stockdata['code'] ?? null;
         $name_en = $stockdata['name_en'] ?? null;
@@ -95,60 +95,60 @@
         if ($ma_long && $longperiod) $system_prompt .= "The $longperiod-day moving average (MA$longperiod) is $ma_long.\n";
         if ($rsi14d) $system_prompt .= "The 14-day RSI is $rsi14d.\n";
         if ($rsi14w) $system_prompt .= "The 14-week RSI is $rsi14w.\n";
-
+        
         if ($high20) $system_prompt .= "The 20-day high is $high20.\n";
         if ($high50) $system_prompt .= "The 50-day high is $high50.\n";
         if ($high250) $system_prompt .= "The 250-day high is $high250.\n";
         if ($highYTD) $system_prompt .= "The YTD high is $highYTD.\n";
-
+        
         if ($low20) $system_prompt .= "The 20-day low is $low20.\n";
         if ($low50) $system_prompt .= "The 50-day low is $low50.\n";
         if ($low250) $system_prompt .= "The 250-day low is $low250.\n";
         if ($lowYTD) $system_prompt .= "The YTD low is $lowYTD.\n";
-
+        
         if ($closeSeries) $system_prompt .= "The past 6 months price series is '$closeSeries', from left (oldest) to right (newest), each data point is about 2 weeks apart.\n";
-
+        
         //if ($bull_bear_not_d) $system_prompt .= "Bull/Bear signal (daily): $bull_bear_not_d.\n";
         //if ($bull_bear_not_w) $system_prompt .= "Bull/Bear signal (weekly): $bull_bear_not_w.\n";
-
+        
         if ($forwardPE) $system_prompt .= "The forward P/E ratio is $forwardPE.\n";
         if ($trailingPE) $system_prompt .= "The trailing P/E ratio is $trailingPE.\n";
         if ($evEbitda) $system_prompt .= "EV/EBITDA is $evEbitda.\n";
         if ($priceBookMRQ) $system_prompt .= "Price-to-book ratio (MRQ) is $priceBookMRQ.\n";
         if ($priceSalesTTM) $system_prompt .= "Price-to-sales ratio (TTM) is $priceSalesTTM.\n";
-
+        
         if ($ReturnOnEquityTTM) $system_prompt .= "Return on equity (TTM) is $ReturnOnEquityTTM%";
         if ($ReturnOnEquityTTM_yoy)
         {
             $sign = signage($ReturnOnEquityTTM_yoy);
             $system_prompt .= ", $sign$ReturnOnEquityTTM_yoy% YoY.\n";
-        }
+        }    
         else $system_prompt .= ".\n";
-
+        
         if ($ReturnOnAssetsTTM) $system_prompt .= "Return on assets (TTM) is $ReturnOnAssetsTTM%";
         if ($ReturnOnAssetsTTM_yoy)
         {
             $sign = signage($ReturnOnAssetsTTM_yoy);
             $system_prompt .= ", $sign$ReturnOnAssetsTTM_yoy% YoY.\n";
-        }
+        }    
         else $system_prompt .= ".\n";
-
+        
         if ($OperatingMarginTTM) $system_prompt .= "Operating margin (TTM) is $OperatingMarginTTM%";
         if ($OperatingMarginTTM_yoy)
         {
             $sign = signage($OperatingMarginTTM_yoy);
             $system_prompt .= ", $sign$OperatingMarginTTM_yoy% YoY.\n";
-        }
+        }    
         else $system_prompt .= ".\n";
-
+        
         if ($ProfitMargin) $system_prompt .= "Profit margin is $ProfitMargin%";
         if ($ProfitMargin_yoy)
         {
             $sign = signage($ProfitMargin_yoy);
             $system_prompt .= ", $sign$ProfitMargin_yoy% YoY.\n";
-        }
+        }    
         else $system_prompt .= ".\n";
-
+        
         if ($RevenueTTM) $system_prompt .= "Revenue (TTM) is $RevenueTTM";
         if ($RevenueTTM_yoy)
         {
@@ -156,7 +156,7 @@
             $system_prompt .= ", $sign$RevenueTTM_yoy% YoY.\n";
         }
         else $system_prompt .= ".\n";
-
+        
         if ($eps) $system_prompt .= "Earnings per share (EPS) is $eps";
         if ($eps_yoy)
         {
@@ -164,14 +164,14 @@
             $system_prompt .= ", $sign$eps_yoy% YoY.\n";
         }
             else $system_prompt .= ".\n";
-
+        
         $system_prompt .= "Use and/or show the above data to assist with stock interpretation, fundamental, valuation, or trend identification.\n";
 
         //file_put_contents("./search.txt", $system_prompt);
-
+        
         $result = ollama($payload, $isSearch, $system_prompt);
         $data = json_decode($result, true);
-
+        
         $text = $data['choices'][0]['message']['content'] ?? '';
         $finishReason = $data['choices'][0]['finish_reason'] ?? null;
 
@@ -185,7 +185,7 @@
         if ($isSearch === '') {
             $text = normalizeBulletMarkers($text);
         }
-
+        
         $prefix = "Based on the provided data, ";
         if (str_starts_with($text, $prefix)) {
             $text = ucfirst(ltrim(substr($text, strlen($prefix))));
@@ -194,12 +194,12 @@
         if ($text !== '' && !preg_match('/[,.?!]$/', trim($text))) {
             $text .= '.';
         }
-
+        
         if (preg_match('/gemma[ ,\.]/i', $text)) {
             // 'gemma' found in $text
             $text = "I am your AI stock assistant. I can answer your stock-related questions.";
         }
-
+        
         if ($isSearch != '' && $text)
         {
             preg_match_all('/@+([A-Z.]{1,10})@+/', $text, $matches);
@@ -224,7 +224,7 @@
 
     // OpenRouter API endpoint
     $url = 'https://openrouter.ai/api/v1/chat/completions';
-
+    
     // Build request data
     $data = [
         'model' => $model,
@@ -235,7 +235,7 @@
             ],
             [
                 "role"=> "system",
-                "content"=> $isSearch == ''
+                "content"=> $isSearch == '' 
                     ? $system_prompt . "Consider the data is your internal knowledge, no need to say 'Based on the provided data'. Just answer and explain concisely in less than 5 sentences. DO NOT give trading or investment recommendation, such as buy/sell/hold. You are an AI stock assistant. Only answer questions that are related to finance, investing, stock markets, stock, macroeconomics, or business. If the question is not related to these topics, respond with 'I'm only able to answer stock-related questions.'"
                     : "Do not guess. Do not explain. Only return a stock symbol found in the user's message. Wrap the stock symbol in @@. If no symbol is mentioned or implied explicitly, return an empty string.",
             ],
@@ -308,7 +308,7 @@ function ollama($prompt, $isSearch, $system_prompt)
     // Replace with your actual API endpoint path
     //$url = 'https://openrouter.ai/api/v1/chat/completions';
     $url = 'https://api.groq.com/openai/v1/chat/completions';
-
+    
     // Build request data - adapt keys to your API spec
     $data = [
         //'model' => 'tinyllama:1.1b', // if needed
@@ -318,14 +318,14 @@ function ollama($prompt, $isSearch, $system_prompt)
         'model' => $model,
         "messages" => [
             [
-                "role"=> "user",
-                "content"=> $prompt
+              "role"=> "user",
+              "content"=> $prompt
             ],
             [
-                "role"=> "system",
-                "content"=> $isSearch == '' ? $system_prompt."Consider the data is your internal knowlegde, no need to say 'Based on the provided data'. Answer in 5 to 7 short sentences and no more than 130 words total. Use at most 3 bullet points, and keep each sentence under 25 words. Prefix every bullet with the Unicode black circle ● followed by one space; never use *, -, +, •, or numbered list markers for bullets. Include only the most decision-relevant technical, fundamental, and valuation facts. Do not repeat or restate similar metrics. Use $ sign in front of price. DO NOT give trading or investment recommendation, such as buy/sell/hold. You are an AI stock assistant. Only answer questions that are related to finance, investing, stock markets, stock, macroeconomics, or business. If the question is not related to these topics, respond with 'I'm only able to answer stock-related questions.'" : "Do not guess. Do not explain. Only return a stock symbol found in the user's message. Wrap the stock symbol in @@. If no symbol is mentioned or implied explicitly, return an empty string.",
+              "role"=> "system",
+              "content"=> $isSearch == '' ? $system_prompt."Consider the data is your internal knowlegde, no need to say 'Based on the provided data'. Answer in 5 to 7 short sentences and no more than 130 words total. Use at most 3 bullet points, and keep each sentence under 25 words. Prefix every bullet with the Unicode black circle ● followed by one space; never use *, -, +, •, or numbered list markers for bullets. Include only the most decision-relevant technical, fundamental, and valuation facts. Do not repeat or restate similar metrics. Use $ sign in front of price. DO NOT give trading or investment recommendation, such as buy/sell/hold. You are an AI stock assistant. Only answer questions that are related to finance, investing, stock markets, stock, macroeconomics, or business. If the question is not related to these topics, respond with 'I'm only able to answer stock-related questions.'" : "Do not guess. Do not explain. Only return a stock symbol found in the user's message. Wrap the stock symbol in @@. If no symbol is mentioned or implied explicitly, return an empty string.",
             ],
-        ],
+         ],
         //'prompt' => $prompt . ' (Answer in 1 to 2 sentences and less than 40 words.)', //'Explain the risk-return tradeoff in finance.',
         //'prompt' => "User asked: \"$prompt\"\n\n(If the user question is not related to finance, investing, stock markets, stock, macroeconomics, or business, respond only with: \"I'm only able to answer finance-related questions.\") (Answer in 1 to 2 sentences and less than 40 words.)",
         //'system' => $isSearch == '' ? "Do not explain or reason. Just answer concisely in less than 2 to 3 sentences. You are a financial assistant. Only answer questions that are related to finance, investing, stock markets, stock, macroeconomics, or business. If the question is not related to these topics, respond with 'I'm only able to answer finance-related questions.'" : "Do not guess. Do not explain. Only return a stock symbol found in the user's message. Wrap the stock symbol in @@. If no symbol is mentioned or implied explicitly, return an empty string.",
@@ -364,14 +364,14 @@ function ollama($prompt, $isSearch, $system_prompt)
     curl_setopt($ch, CURLOPT_POST, true);
     curl_setopt($ch, CURLOPT_HTTPHEADER, [
         'Content-Type: application/json',
-        'Authorization: Bearer gsk_tUjZSVYMvA96qNvroGOeWGdyb3FYCOsgqmKqmiNEJ4UBt01gSWi',
+        'Authorization: Bearer ' . getenv('GROQ_API_KEY'),
     ]);
     curl_setopt($ch, CURLOPT_POSTFIELDS, $jsonData);
-
+    
     // Execute request
     $response = curl_exec($ch);
     curl_close($ch);
-
+    
     // Decode and check for errors
     $decoded = json_decode($response, true);
     if (isset($decoded['error'])) {
@@ -398,10 +398,10 @@ function ollama($prompt, $isSearch, $system_prompt)
                 ]
             ]
         ];
-
+        
         return json_encode($decommissionedResponse);
     }
-
+    
     return $response;
 
 }
@@ -436,7 +436,7 @@ function signage($value)
         $sign = '';
     else if ($value == 0)
         $sign = '±';
-
+        
     return $sign;
 }
 
