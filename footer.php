@@ -3363,6 +3363,52 @@ document.addEventListener('click', function(e) {
 })();
 </script>
 
+<?php if (isset($page) && ($page === 'market' || $page === 'econ') && empty($miq_account_user)): ?>
+<script>
+(function () {
+    const prompt = document.getElementById('research-access');
+    if (!prompt) return;
+
+    const buttons = prompt.querySelectorAll('.research-actions a');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let timer;
+    let pulses = [];
+
+    function highlightButtons() {
+        window.removeEventListener('scroll', afterScroll);
+        if (reducedMotion.matches) return;
+        buttons.forEach(function (button) {
+            if (!button.animate) return;
+            pulses.push(button.animate([
+                { transform: 'scale(1)', opacity: 1 },
+                { transform: 'scale(1.06)', opacity: 0.76 }
+            ], { duration: 320, iterations: 4, direction: 'alternate', easing: 'ease-in-out' }));
+        });
+    }
+
+    // Wait for the scroll to settle, including when the prompt is already in view.
+    function afterScroll() {
+        clearTimeout(timer);
+        timer = setTimeout(highlightButtons, 100);
+    }
+
+    document.querySelectorAll('.indicator-preview .nav-tabs a[href="#research-access"]').forEach(function (tab) {
+        tab.addEventListener('click', function (event) {
+            if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            pulses.forEach(function (pulse) { pulse.cancel(); });
+            pulses = [];
+            if (location.hash !== tab.hash) history.pushState(history.state, '', tab.hash);
+            prompt.focus({ preventScroll: true });
+            prompt.scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth', block: 'center' });
+            window.addEventListener('scroll', afterScroll, { passive: true });
+            afterScroll();
+        });
+    });
+})();
+</script>
+<?php endif; ?>
+
 <!-- Theme scripts -->
 <script src="assets/js/highcharts-theme.js?v=20260709.9"></script>
 <script src="assets/js/theme.js?v=20260731.1"></script>
