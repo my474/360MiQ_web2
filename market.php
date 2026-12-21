@@ -165,7 +165,7 @@
     ?>
     <?php include "./meta.php" ?>
     <?php if (!$miq_account_user): ?>
-        <link rel="stylesheet" href="assets/css/research-preview.css?v=3">
+        <link rel="stylesheet" href="assets/css/research-preview.css">
     <?php endif; ?>
     <meta property="og:title" content="<?php echo $exchangeName . " Market Indicators - 360MiQ.com"; ?>" />
     <meta name="description" content="<?php echo $exchangeName; ?> market indicators including breadth, sector performance, heatmaps, valuation bands and advance-decline data." />
