@@ -167,7 +167,7 @@ function lazyRenderChart(containerId, renderChart, rootMargin) {
 const minGridNum = 3;
 var marketFeaturedPostsLoaded = false;
 function loadMarketFeaturedPosts() {
-  if (marketFeaturedPostsLoaded) return;
+  if (!marketCriticalRequests.featuredPosts || marketFeaturedPostsLoaded) return;
   marketFeaturedPostsLoaded = true;
   marketCriticalRequests.featuredPosts.done(function (result) {
     if (result == "") {
@@ -276,9 +276,6 @@ function updateColumns() {
       featuredGridCount < minGridNum ? minGridNum : featuredGridCount;
   }
 }
-window.addEventListener("resize", updateColumns);
-updateColumns();
-
 var featuredHoldersSyncing = false;
 function getFeaturedPostParts(item) {
   return {
@@ -355,17 +352,22 @@ function syncFeaturedHolders() {
   }
   featuredHoldersSyncing = false;
 }
-if (window.MutationObserver) {
-  var featuredHoldersObserver = new MutationObserver(syncFeaturedHolders);
-  featuredHoldersObserver.observe(document.getElementById("blogGrid"), {
-    childList: true,
-    subtree: true,
-    attributes: true,
-    attributeFilter: ["style"],
-  });
+var featuredGrid = document.getElementById("blogGrid");
+if (featuredGrid) {
+  updateColumns();
+  window.addEventListener("resize", updateColumns);
+  if (window.MutationObserver) {
+    var featuredHoldersObserver = new MutationObserver(syncFeaturedHolders);
+    featuredHoldersObserver.observe(featuredGrid, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["style"],
+    });
+  }
+  syncFeaturedHolders();
+  window.addEventListener("resize", syncFeaturedHolders);
 }
-syncFeaturedHolders();
-window.addEventListener("resize", syncFeaturedHolders);
 window.addEventListener("popstate", function () {
   const params = new URLSearchParams(window.location.search);
   const tab = params.get("tab") || "1";

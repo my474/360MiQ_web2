@@ -165,7 +165,7 @@
     ?>
     <?php include "./meta.php" ?>
     <?php if (!$miq_account_user): ?>
-        <link rel="stylesheet" href="assets/css/research-preview.css?v=2">
+        <link rel="stylesheet" href="assets/css/research-preview.css?v=3">
     <?php endif; ?>
     <meta property="og:title" content="<?php echo $exchangeName . " Market Indicators - 360MiQ.com"; ?>" />
     <meta name="description" content="<?php echo $exchangeName; ?> market indicators including breadth, sector performance, heatmaps, valuation bands and advance-decline data." />
@@ -379,10 +379,12 @@ var marketCriticalRequests = {
         url: "/db_market_get.php?data=<?php echo rawurlencode($data); ?>",
         dataType: "text"
     }),
+    <?php if ($miq_account_user): ?>
     featuredPosts: $.ajax({
         url: "db_featuredblogpost_get.php",
         dataType: "text"
     })
+    <?php endif; ?>
 };
 </script>
 <style>
@@ -587,9 +589,10 @@ function adsBlocked(callback){
 }
 </script>
 </div>-->
-    <main class="page<?= $miq_account_user ? '' : ' research-preview' ?>"<?= $miq_account_user ? '' : ' inert' ?> style="cursor: default;">
+    <main class="page<?= $miq_account_user ? '' : ' research-preview indicator-preview' ?>"<?= $miq_account_user ? '' : ' inert' ?> style="cursor: default;">
         <section class="clean-block clean-form" style="padding: 0px 0px 30px;">
             <h1 class="sr-only"><?php echo $exchangeName." "; ?>Market Indicators - Market Breadth, Short Selling Ratio, Sector Performance, Market Heatmap, PE Band, Advance Decline Ratio</h1>
+            <?php if ($miq_account_user): ?>
             <div id="featuredpost" class="container" style="padding: 0px 0px 0px;min-height:274px">
                 <div class=" text-center container" style="margin: 70px 0 0;padding-right:0;padding-left:0">
                     <div class="container py-5" style="padding: 0px 0px 0px">
@@ -619,8 +622,9 @@ function adsBlocked(callback){
                 </div>
             </div>
 
+            <?php endif; ?>
             <div class="container" style="padding: 30px 0px 0px;">
-                <div id="indicatorCard" style="margin: 70px 0 0;text-align:center;font-size:1.7rem;font-weight:500"><?php echo $exchangeName." "; ?>Market Indicators</div>
+                <div id="indicatorCard" class="indicator-title" style="margin: 70px 0 0;text-align:center;font-size:1.7rem;font-weight:500"><?php echo $exchangeName." "; ?>Market Indicators</div>
                 <?php if (miq_community_enabled()): ?>
                     <div class="miq-community-pulse-placement">
                         <?php include __DIR__ . '/components/community-pulse.php'; ?>
@@ -648,6 +652,7 @@ function adsBlocked(callback){
                             <div class="tab-pane active" role="tabpanel" id="tab-1">
                                 
                                             
+                                <?php if ($miq_account_user): ?>
                                 <div id="pinnedpost" class="card clean-card text-center container" style="padding: 0;margin-bottom:16px">
                                   <div class=" text-center container" style="margin: 0 0 -4px 0;padding:8px 26px 0px 26px;">
                                     <div id="pinnedGridItem1">
@@ -667,8 +672,9 @@ function adsBlocked(callback){
                                   </div>
                                 </div>
             
+                                <?php endif; ?>
                                 <h2 style="text-align:center; margin:15px 0;"><?php echo $exchangeName." ";?> Market Breadth</h2>
-                                <div>
+                                <div class="first-indicator-chart">
                                     <!--<div id="loader-icon" style="padding:100px"><img src="assets/img/LoaderIcon.gif" /></div>-->
                                     <div id="loader-icon" style="margin:150px 150px 0px;" class="spinner-border text-warning" role="status">
                                       <span class="sr-only">Loading...</span>
@@ -2248,7 +2254,7 @@ window.__MARKET_PAGE_CONFIG = {
     "indexname": <?php echo json_encode($indexname, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
 };
 </script>
-<script src="assets/js/pages/market-main.js?v=20261222.1"></script>
+<script src="assets/js/pages/market-main.js?v=20261222.2"></script>
 <script>
 function YearlyTrendToggle(isPercent, id, Series_Name = "") {
     if (Series_Name == "")
