@@ -3382,7 +3382,12 @@ document.addEventListener('click', function(e) {
             pulses.push(button.animate([
                 { transform: 'scale(1)', opacity: 1 },
                 { transform: 'scale(1.06)', opacity: 0.76 }
-            ], { duration: 320, iterations: 4, direction: 'alternate', easing: 'ease-in-out' }));
+            ], {
+                duration: 700,
+                iterations: 4,
+                direction: 'alternate',
+                easing: 'cubic-bezier(0.37, 0, 0.63, 1)'
+            }));
         });
     }
 
