@@ -1907,7 +1907,16 @@ function adsBlocked(callback){
         </div>
     <?php endif; ?>
     </main>
-    <?php if (!$miq_account_user) require __DIR__ . '/components/research-preview.php'; ?>
+    <?php if (!$miq_account_user): ?>
+    <section class="research-access" aria-labelledby="research-access-title">
+        <h2 id="research-access-title">See the full stock analysis</h2>
+        <p>Explore valuation bands, technical indicators, financial health and peer performance.</p>
+        <div class="research-actions">
+            <a class="research-register" href="account.php?view=register&amp;return_to=<?= rawurlencode($request_uri) ?>">Sign up free</a>
+            <a class="research-login" href="account.php?view=login&amp;return_to=<?= rawurlencode($request_uri) ?>">Sign in</a>
+        </div>
+    </section>
+    <?php endif; ?>
     <p></p>
 
 <script>
@@ -2020,8 +2029,8 @@ window.__STOCKINFO_PAGE_CONFIG = {
     "name_tc": <?php echo json_encode(isset($name_tc) ? $name_tc : '', JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
 };
 </script>
-<script src="assets/js/ValuationBands.js?v=20261222.1"></script>
-<script src="assets/js/pages/stockinfo-main.js?v=20261222.1"></script>
+<script src="assets/js/ValuationBands.js?v=20261222.4"></script>
+<script src="assets/js/pages/stockinfo-main.js?v=20261222.4"></script>
 <script src="assets/js/stock-account-tools.js?v=20260806.2" defer></script>
 <script>
 (function () {

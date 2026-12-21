@@ -1008,7 +1008,18 @@ function adsBlocked(callback){
             </div>
         </section>
     </main>
-    <?php if (!$miq_account_user) require __DIR__ . '/components/research-preview.php'; ?>
+    <?php if (!$miq_account_user): ?>
+    <section class="research-access" aria-labelledby="research-access-title">
+        <h2 id="research-access-title">See all economic indicators</h2>
+        <p><?= $country === 'HK'
+            ? 'Follow changes in the labour force, participation and underemployment over time.'
+            : 'Compare historical trends in employment, growth, inflation, interest rates and housing.' ?></p>
+        <div class="research-actions">
+            <a class="research-register" href="account.php?view=register&amp;return_to=<?= rawurlencode($request_uri) ?>">Sign up free</a>
+            <a class="research-login" href="account.php?view=login&amp;return_to=<?= rawurlencode($request_uri) ?>">Sign in</a>
+        </div>
+    </section>
+    <?php endif; ?>
 
 <script src="https://code.highcharts.com/stock/8.2.0/highstock.js"></script>
 <script src="https://code.highcharts.com/stock/8.2.0/modules/no-data-to-display.js"></script>
@@ -1081,7 +1092,7 @@ window.__ECON_PAGE_CONFIG = {
     "indexname": <?php echo json_encode($indexname, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
 };
 </script>
-<script src="assets/js/pages/econ-main.js?v=20261222.1"></script>
+<script src="assets/js/pages/econ-main.js?v=20261222.4"></script>
 
 <?php include "./footer.php" ?>
 

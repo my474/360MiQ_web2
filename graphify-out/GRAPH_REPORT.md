@@ -1,11 +1,11 @@
 # Graph Report - .  (2026-12-22)
 
 ## Corpus Check
-- 177 files · ~835,502 words
+- 176 files · ~835,528 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1865 nodes · 3683 edges · 177 communities detected
+- 1864 nodes · 3683 edges · 176 communities detected
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
@@ -186,7 +186,6 @@
 - [[_COMMUNITY_Community 173|Community 173]]
 - [[_COMMUNITY_Community 174|Community 174]]
 - [[_COMMUNITY_Community 175|Community 175]]
-- [[_COMMUNITY_Community 176|Community 176]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `runUnsafe()` - 32 edges
@@ -909,10 +908,6 @@ Nodes (0):
 Cohesion: 1.0
 Nodes (0): 
 
-### Community 176 - "Community 176"
-Cohesion: 1.0
-Nodes (0): 
-
 ## Knowledge Gaps
 - **2 isolated node(s):** `MiqAccountRateLimitException`, `MiqAccountNotificationDeviceLimitException`
   These have ≤1 connection - possible missing edges or undocumented components.
@@ -1094,9 +1089,7 @@ Nodes (0):
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 - **Thin community `Community 174`** (1 nodes): `community-pulse.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 175`** (1 nodes): `research-preview.php`
-  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 176`** (1 nodes): `stock-account-tools.php`
+- **Thin community `Community 175`** (1 nodes): `stock-account-tools.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 
 ## Suggested Questions

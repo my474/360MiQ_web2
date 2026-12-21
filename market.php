@@ -2051,7 +2051,16 @@ function adsBlocked(callback){
             </div>
         </section>
     </main>
-    <?php if (!$miq_account_user) require __DIR__ . '/components/research-preview.php'; ?>
+    <?php if (!$miq_account_user): ?>
+    <section class="research-access" aria-labelledby="research-access-title">
+        <h2 id="research-access-title">See all market indicators</h2>
+        <p>Compare market breadth, sector performance, valuation bands and advance-decline trends.</p>
+        <div class="research-actions">
+            <a class="research-register" href="account.php?view=register&amp;return_to=<?= rawurlencode($request_uri) ?>">Sign up free</a>
+            <a class="research-login" href="account.php?view=login&amp;return_to=<?= rawurlencode($request_uri) ?>">Sign in</a>
+        </div>
+    </section>
+    <?php endif; ?>
 
 <script src="https://code.highcharts.com/stock/8.2.0/highstock.js"></script>
 <script src="https://code.highcharts.com/stock/8.2.0/modules/no-data-to-display.js"></script>
@@ -2254,7 +2263,7 @@ window.__MARKET_PAGE_CONFIG = {
     "indexname": <?php echo json_encode($indexname, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
 };
 </script>
-<script src="assets/js/pages/market-main.js?v=20261222.2"></script>
+<script src="assets/js/pages/market-main.js?v=20261222.4"></script>
 <script>
 function YearlyTrendToggle(isPercent, id, Series_Name = "") {
     if (Series_Name == "")
