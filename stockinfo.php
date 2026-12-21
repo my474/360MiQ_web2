@@ -2029,8 +2029,8 @@ window.__STOCKINFO_PAGE_CONFIG = {
     "name_tc": <?php echo json_encode(isset($name_tc) ? $name_tc : '', JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
 };
 </script>
-<script src="assets/js/ValuationBands.js?v=20261222.4"></script>
-<script src="assets/js/pages/stockinfo-main.js?v=20261222.4"></script>
+<script src="assets/js/ValuationBands.js?v=<?= filemtime(__DIR__ . '/assets/js/ValuationBands.js') ?>"></script>
+<script src="assets/js/pages/stockinfo-main.js?v=<?= filemtime(__DIR__ . '/assets/js/pages/stockinfo-main.js') ?>"></script>
 <script src="assets/js/stock-account-tools.js?v=20260806.2" defer></script>
 <script>
 (function () {

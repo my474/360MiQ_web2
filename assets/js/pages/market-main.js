@@ -167,7 +167,7 @@ function lazyRenderChart(containerId, renderChart, rootMargin) {
 const minGridNum = 3;
 var marketFeaturedPostsLoaded = false;
 function loadMarketFeaturedPosts() {
-  if (!marketCriticalRequests.featuredPosts || marketFeaturedPostsLoaded) return;
+  if (!featuredGrid || !marketCriticalRequests.featuredPosts || marketFeaturedPostsLoaded) return;
   marketFeaturedPostsLoaded = true;
   marketCriticalRequests.featuredPosts.done(function (result) {
     if (result == "") {
@@ -261,19 +261,20 @@ function embedVideo(
   document.getElementById(videoContainer).appendChild(iframe);
 }
 function updateColumns() {
+  const grid = document.getElementById("blogGrid");
+  if (!grid) return;
   const width = window.innerWidth;
   if (width < 768 && featuredGridCount > 0) {
     document.getElementById("blogGridItem2").style.display = "none";
     document.getElementById("blogGridItem3").style.display = "none";
     document.getElementById("blogGridItem4").style.display = "none";
     document.getElementById("blogGridItem5").style.display = "none";
-    document.getElementById("blogGrid").style.columnCount = 1;
+    grid.style.columnCount = 1;
   } else {
     for (var i = 0; i < featuredGridCount; i++) {
       document.getElementById("blogGridItem" + (i + 1)).style.display = "";
     }
-    document.getElementById("blogGrid").style.columnCount =
-      featuredGridCount < minGridNum ? minGridNum : featuredGridCount;
+    grid.style.columnCount = featuredGridCount < minGridNum ? minGridNum : featuredGridCount;
   }
 }
 var featuredHoldersSyncing = false;
