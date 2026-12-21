@@ -1,4 +1,5 @@
 <?php
+    header('Cache-Control: private, no-store');
     require_once __DIR__ . '/account/bootstrap.php';
     $map = isset($_GET["map"]) ? $_GET["map"] : '';
     $longMA = 200;
@@ -369,6 +370,7 @@ html[data-theme="dark"] body.match-left-y-axis-to-labels .theme-left-y-axis-mono
 <link href="https://cdn.anychart.com/releases/v8/css/anychart-ui.min.css?hcode=c11e6e3cfefb406e8ce8d99fa8368d33" type="text/css" rel="stylesheet">
 <link href="https://cdn.anychart.com/releases/v8/fonts/css/anychart-font.min.css?hcode=c11e6e3cfefb406e8ce8d99fa8368d33" type="text/css" rel="stylesheet"-->
 <!--script src="https://code.jquery.com/jquery-3.5.1.js"></script //if dataTable weird, may need this js--> 
+<?php if ($miq_account_user): ?>
 <script>
 var marketCriticalRequests = {
     marketData: $.ajax({
@@ -381,6 +383,7 @@ var marketCriticalRequests = {
     })
 };
 </script>
+<?php endif; ?>
 <style>
 .irs {
 	font-family: Montserrat
@@ -521,6 +524,9 @@ var marketCriticalRequests = {
 </style>
 
 <?php $page = 'market'; include "./header.php" ?>
+<?php if (!$miq_account_user): ?>
+    <?php require __DIR__ . '/components/research-preview.php'; ?>
+<?php else: ?>
 
 <!--<div style="cursor: default;">
 <div id="adblockerMSG" class="container">
@@ -2264,6 +2270,7 @@ function YearlyTrendToggle(isPercent, id, Series_Name = "") {
 </script>
 <script src="assets/js/price-display-page-hooks.js?v=20260624.1"></script>
 
+<?php endif; ?>
 <?php include "./footer.php" ?>
 
     <!--<script src="assets/js/jquery.min.js"></script>-->
@@ -2272,6 +2279,7 @@ function YearlyTrendToggle(isPercent, id, Series_Name = "") {
     <script src="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.10.0/baguetteBox.min.js"></script>
     <script src="assets/js/smoothproducts.min.js"></script>
     <script src="assets/js/theme.js"></script>-->
+    <?php if ($miq_account_user): ?>
     <script src="assets/js/ADChart.js?v=20260625.1"></script>
     <script src="assets/js/Bubble.js"></script>
     <script src="assets/js/bubble-price-policy.js?v=20260624.1"></script>
@@ -2280,9 +2288,12 @@ function YearlyTrendToggle(isPercent, id, Series_Name = "") {
     <!--<script src="assets/js/GaugeChart.js"></script>-->
     <!--script src="https://code.highcharts.com/maps/8.0.4/modules/map.js"></script-->
     <!--<script src="https://code.highcharts.com/stock/8.0.4/modules/pattern-fill.js"></script>-->
+    <?php endif; ?>
     <script src="assets/js/jquery-ui1.12.1.min.js"></script>
     <!--<script src="assets/js/jquery.ui.treemap.js"></script>-->
+    <?php if ($miq_account_user): ?>
     <script src="assets/js/ValuationBands.js?v=20260625.1"></script>
+    <?php endif; ?>
     <!--<script src="assets/js/yaxis-panning.js"></script>-->
 </body>
 

@@ -1,4 +1,5 @@
 <?php
+    header('Cache-Control: private, no-store');
     define('A',true);
     include '/home2/aamiqcom/php_script/mysql_vars_stock.php';
 
@@ -124,8 +125,6 @@
             $value = isset($itemRow['value']) ? $itemRow['value'] : '';
             $line = $marketcap.'_'. $exchange.'_'. $name_tc.'_'. $name_en.'_'. $boardlot.'_'. $shortsell_eligible.'_'. $stock_options.'_'. $stock_futures.'_'. $marketcap_percentile.'_'.$eps.'_'.$pe.'_'.$currency1.'_'.$isIEX.'_'.$code.'_'.$value;
         }
-
-        mysqli_close($connection);
 
         if ($line != "")
         {
@@ -816,6 +815,10 @@ a:hover.sectorperformance {
 </style>
 
 <?php $page = 'stockinfo'; include "./header.php" ?>
+<?php if (!$miq_account_user): ?>
+    <?php require __DIR__ . '/components/research-preview.php'; ?>
+<?php else: ?>
+    <?php mysqli_close($connection); ?>
 
 <!--<div style="cursor: default;">
 <div id="adblockerMSG" class="container">
@@ -2071,6 +2074,7 @@ document.querySelectorAll('.mirrorscan-stockcode').forEach(function (element) {
 });
 </script>
 
+<?php endif; ?>
 <?php include "./footer.php" ?>
 
     <!--<script src="assets/js/jquery.min.js"></script>-->

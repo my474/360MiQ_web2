@@ -1,4 +1,5 @@
 <?php
+    header('Cache-Control: private, no-store');
     $country = strtoupper(isset($_GET["country"]) ? $_GET["country"] : 'US');
     $indexname = "";
     $exchangeName = "";
@@ -101,6 +102,7 @@ html[data-theme="dark"] body.match-left-y-axis-to-labels .theme-left-y-axis-mono
 <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.0/jquery.min.js"></script>
 <script src="assets/js/Utils.js"></script>
 <!--script src="https://code.jquery.com/jquery-3.5.1.js"></script //if dataTable weird, may need this js--> 
+<?php if ($miq_account_user): ?>
 <script>
 var econCriticalRequests = {
     labor: $.ajax({
@@ -109,6 +111,7 @@ var econCriticalRequests = {
     })
 };
 </script>
+<?php endif; ?>
 <style>
 .irs {
 	font-family: Montserrat
@@ -261,6 +264,9 @@ var econCriticalRequests = {
 </style>
 
 <?php $page = 'econ'; include "./header.php" ?>
+<?php if (!$miq_account_user): ?>
+    <?php require __DIR__ . '/components/research-preview.php'; ?>
+<?php else: ?>
 
 <!--<div style="cursor: default;">
 <div id="adblockerMSG" class="container">
@@ -1076,6 +1082,7 @@ window.__ECON_PAGE_CONFIG = {
 </script>
 <script src="assets/js/pages/econ-main.js?v=20260619.2"></script>
 
+<?php endif; ?>
 <?php include "./footer.php" ?>
 
     <!--<script src="assets/js/jquery.min.js"></script>-->
