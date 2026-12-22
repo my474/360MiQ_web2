@@ -341,9 +341,9 @@ function adsBlocked(callback){
                                 return '<a class="nav-link' . $active . ' mynav-link" role="tab" data-toggle="tab" href="#tab-' . $number . '">';
                             }
                             if ($number === 1) {
-                                return '<a class="nav-link active" href="#chartcontainerA1" aria-current="true">';
+                                return '<a class="nav-link active" href="#chartcontainerA1" data-indicator-tab="1" aria-current="true">';
                             }
-                            return '<a class="nav-link" href="#research-access" title="Sign in to view" aria-describedby="research-access-title">'
+                            return '<a class="nav-link" href="#research-access" data-indicator-tab="' . $number . '" title="Sign in to view" aria-describedby="research-access-title">'
                                 . '<svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14" fill="none" stroke="currentColor" stroke-width="1.4">'
                                 . '<rect x="1" y="6" width="10" height="7" rx="1.5"/><path d="M3 6V4a3 3 0 0 1 6 0v2"/></svg>&nbsp;';
                         };

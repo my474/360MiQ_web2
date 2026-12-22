@@ -3406,9 +3406,25 @@ document.addEventListener('click', function(e) {
         afterScroll();
     }
 
-    document.querySelectorAll('.indicator-preview .nav-tabs a[href="#research-access"]').forEach(function (tab) {
+    // Members open indicator tabs by number. Keep the exchange, country and
+    // installation path when the guest chooses a different tab before login.
+    function setIndicatorReturn(number) {
+        const target = new URL(location.href);
+        target.searchParams.set('tab', number);
+        buttons.forEach(function (button) {
+            const account = new URL(button.href);
+            account.searchParams.set('return_to', target.pathname + target.search);
+            button.href = account.href;
+        });
+    }
+
+    document.querySelectorAll('.indicator-preview .nav-tabs a[href="#research-access"], .indicator-preview .nav-tabs [data-indicator-tab="1"]').forEach(function (tab) {
+        const number = tab.dataset.indicatorTab;
+        if (number && location.hash === '#tab-' + number) setIndicatorReturn(number);
         tab.addEventListener('click', function (event) {
             if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+            if (number) setIndicatorReturn(number);
+            if (tab.hash !== '#research-access') return;
             event.preventDefault();
             if (location.hash !== tab.hash) history.pushState(history.state, '', tab.hash);
             showAccessPrompt();
