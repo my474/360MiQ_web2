@@ -899,11 +899,13 @@ function adsBlocked(callback){
                 
         </div>
         
+    <?php if ($miq_account_user): ?>
         <div id="peersCard" class="card clean-card text-center" style="float:left; width: 100%; margin-bottom: 0px;display: none;">
             <!--div id="stockname" style="padding:8px; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;"></div-->
             <div id="peersContent" style="padding:0px;display: none;"></div>
         </div>
-        <div class="col-md-12 table-condensed cf">
+    <?php endif; ?>
+        <div class="col-md-12 table-condensed<?= $miq_account_user ? ' cf' : ' px-0' ?>">
             
 <!--<div id="wrapper">
 <div id="gaugecontainer1" style="float:left; width: 50%; "></div>
@@ -912,7 +914,7 @@ function adsBlocked(callback){
 </div> -->
 <!--<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css" integrity="sha384-oS3vJWv+0UjzBfQzYUhtDYW+Pj2yciDJxpsK1OYPAYjqT085Qq/1cq5FLXAZQ7Ay" crossorigin="anonymous">-->
 <div id="wrapper" class="myWrapper">
-    <div class="card clean-card text-center col-sm-6 col-lg-4 within1" style="float:left; min-height: 407px; background-color:#f9f9f9;">
+    <div class="card clean-card text-center col-sm-6 col-lg-4 within1" style="float:left; <?= $miq_account_user ? 'min-height: 407px;' : '' ?> background-color:#f9f9f9;">
     <!--<div id="stockname" style="padding:10px; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" data-toggle="tooltip" data-placement="top">
     </div> -->
         <div class="card-header2" id="priceinfo" style="background-image:linear-gradient(#F3f3c9, #Ffffe9, #F3f3c9);">
@@ -946,10 +948,12 @@ function adsBlocked(callback){
                 <td id="cell51" height="20" style="font-size: 11px; text-align:left; float:left; width: 72%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">EPS</td>
                 <td height="20" style="font-size: 11px; text-align:right; float:left; width: 28%; white-space: nowrap; overflow: hidden;" id="eps" >-</td>
             </tr>            
+    <?php if ($miq_account_user): ?>
             <tr style="background-color:rgba(0, 0, 0, 0);">
                 <td style="font-size: 11px; text-align:left; float:left; width: 72%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">Dividend Yield</td>
                 <td style="font-size: 11px; text-align:right; float:left; width: 28%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; " id="dividend" >-</td>
             </tr>
+    <?php endif; ?>
         </table>
     </div> 
     </div>
@@ -965,6 +969,7 @@ function adsBlocked(callback){
 
                 <td id="cellytd" style="background-color:#ecf6fc;font-size: 10px;padding:3px">YTD: -</td>
             </tr>
+    <?php if ($miq_account_user): ?>
             <tr style="background-color:rgba(0, 0, 0, 0);">
                 <td id="cell1y" style="background-color:#ecf6fc;font-size: 10px;padding:3px">1 year: -</td>
 
@@ -974,6 +979,7 @@ function adsBlocked(callback){
 
                 <td id="cell8y" style="font-size: 10px;padding:3px">8 years: -</td>
             </tr>
+    <?php endif; ?>
         </table>
     </div>
     <div style="margin:0" class="not-selectable">
@@ -985,6 +991,7 @@ function adsBlocked(callback){
 }
 </style>
         </div>
+    <?php if ($miq_account_user): ?>
         <div id="performanceTable" style="padding:10px 10px 0px;background-color:#f9f9f9;height:100%;">
             <table width="100%">
                 <tr>
@@ -1030,6 +1037,7 @@ function adsBlocked(callback){
                 </tr>
             </table>
         </div>
+    <?php endif; ?>
     </div>
     <div id="stockcontainer" class="card clean-card text-center not-selectable col-sm-6 col-lg-4 within2" style="float:right; height:407px; ">
         <table id="nodatatable" style="width:100%;">
@@ -1057,6 +1065,7 @@ function adsBlocked(callback){
 
         </div>
 
+    <?php if ($miq_account_user): ?>
         <div class="col-sm-6 col-lg-4"><!-- style="padding:0px 0px 0px 15px">-->
             
 <div class="card clean-card text-center">
@@ -1064,8 +1073,9 @@ function adsBlocked(callback){
     <div class="not-selectable" id="polarcontainer" style="width: 100%; height: 292px; "></div>
     <div id="comment" style="width: 100%; height: 113px; padding: 0px 5px 0px 5px; font-size: 15px"></div>
 </div>
-
-</div></div></div>
+</div>
+    <?php endif; ?>
+</div></div>
 </section>
     <?php if ($miq_account_user): ?>
     <div class="container miq-stock-tools-placement">
@@ -1942,7 +1952,7 @@ function loadStockStyle(href)
 var preloadedStockQuoteRequest = null;
 <?php if ($line != "" && $stockcode != "") { ?>
 preloadedStockQuoteRequest = $.ajax({
-    url: "/db_stockquote_get.php?data=<?php echo rawurlencode($stockcode); ?>&isIEX=<?php echo rawurlencode($isIEX); ?>",
+    url: "db_stockquote_get.php?<?= $miq_account_user ? '' : 'preview=1&' ?>data=<?php echo rawurlencode($stockcode); ?>&isIEX=<?php echo rawurlencode($isIEX); ?>",
     dataType: "text"
 });
 <?php } ?>
@@ -2020,9 +2030,16 @@ var anychartReady = loadStockScript('assets/js/anychart-bundle.min.js')
 <script src="assets/js/LanguageTimezone.js"></script>
 <script src="assets/js/jquery.sparkline.min.js"></script>
 <script>
+<?php
+    // Keep the positional format, omitting the member-only Trend Gauge.
+    $stockOverview = $line;
+    if (!$miq_account_user && $line !== '') {
+        $stockOverview = substr($line, 0, strrpos($line, '_') + 1);
+    }
+?>
 window.__STOCKINFO_PAGE_CONFIG = {
     "stockcode": <?php echo json_encode($stockcode, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>,
-    "stockinfo": <?php echo json_encode($line, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>,
+    "stockinfo": <?php echo json_encode($stockOverview, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>,
     "resolved": <?php echo $line !== '' ? 'true' : 'false'; ?>,
     "exchange": <?php echo json_encode($exchange, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>,
     "name_en": <?php echo json_encode(isset($name_en) ? $name_en : '', JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>,

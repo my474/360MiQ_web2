@@ -1,4 +1,6 @@
-<?php 
+<?php
+require_once __DIR__ . '/account/bootstrap.php';
+
     if (!isset($_SERVER["HTTP_X_REQUESTED_WITH"]) || 
         (empty($_SERVER["HTTP_X_REQUESTED_WITH"]) && $_SERVER["HTTP_X_REQUESTED_WITH"] != "XMLHttpRequest")) {
         if (realpath($_SERVER["SCRIPT_FILENAME"]) == __FILE__) { // direct access denied
@@ -15,55 +17,14 @@
         strpos($referer, 'https://www.aamiq.com') === 0 ||        
         ((strpos($browser, 'PaleMoon') !== false || strpos($browser, 'Firefox') !== false) && $referer == '')) // Palemoon, WaterFox, SeaMonkey has no referer
     {
-        define('A',true);
-    	include '../../php_script/mysql_vars_stock.php';
+        $connection = miq_stock_db();
  	
     	$data= isset($_GET["data"]) ? strtoupper(urldecode($_GET["data"])) : '';
 
-        $codes = explode(",", $data);
-        
-		$MS = [];
-		$ALT = [];
-		$EOD = [];
-		
-		for ($i = 0; $i < sizeof($codes); $i++)
-		{
-			if (endsWith($codes[$i], ".HK"))
-			{
-				array_push($ALT, $codes[$i]);
-			}
-			else if (endsWith($codes[$i], ".L") || endsWith($codes[$i], ".T") || endsWith($codes[$i], ".SZ") || endsWith($codes[$i], ".SS") || endsWith($codes[$i], ".SH"))
-			{
-				array_push($EOD, $codes[$i]);
-			}
-			else
-			{
-				array_push($MS, $codes[$i]);
-			}
-		}
-		
-        $size = 10 - sizeof($ALT);
-        for ($i = 0; $i < $size; $i++)
-        {
-            array_push($ALT, "");
-        }
-		
-		$size = 10 - sizeof($EOD);
-        for ($i = 0; $i < $size; $i++)
-        {
-            array_push($EOD, "");
-        }
-		
-		$size = 10 - sizeof($MS);
-        for ($i = 0; $i < $size; $i++)
-        {
-            array_push($MS, "");
-        }
+        // The query binds the same ten codes three times, including single-stock races.
+        $codes = array_pad(array_slice(explode(",", $data), 0, 10), 10, "");
 
-	    //if ($data == "510500.SH") // EODhistorical.com has this wrong in 2015, use .SS instead as also for market breadth
-	        //$data = "510500.SS";
-	        
-	    $isIEX = isset($_GET["isIEX"]) && $_GET["isIEX"] === "1" ? "1" : "0";
+        $isIEX = isset($_GET["isIEX"]) && $_GET["isIEX"] === "1" ? "1" : "0";
 
         $price_history = "price_history";
         /*if (endsWith($data, ".HK"))
