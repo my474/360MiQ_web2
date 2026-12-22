@@ -18,11 +18,15 @@ require_once __DIR__ . '/account/bootstrap.php';
         ((strpos($browser, 'PaleMoon') !== false || strpos($browser, 'Firefox') !== false) && $referer == '')) // Palemoon, WaterFox, SeaMonkey has no referer
     {
         $connection = miq_stock_db();
- 	
-    	$data= isset($_GET["data"]) ? strtoupper(urldecode($_GET["data"])) : '';
 
-        // The query binds the same ten codes three times, including single-stock races.
-        $codes = array_pad(array_slice(explode(",", $data), 0, 10), 10, "");
+        $data = $_GET['data'] ?? '';
+        if (!is_string($data)) return;
+        $data = strtoupper(str_replace("\0", '', $data));
+        $codes = preg_split('/[,\s]+/', $data, -1, PREG_SPLIT_NO_EMPTY);
+        if (!$codes) return;
+
+        // Empty strings can match blank, NUL-padded symbols in the price tables.
+        $codes = array_pad(array_slice($codes, 0, 10), 10, null);
 
         $isIEX = isset($_GET["isIEX"]) && $_GET["isIEX"] === "1" ? "1" : "0";
 
@@ -98,6 +102,8 @@ require_once __DIR__ . '/account/bootstrap.php';
     	$previousVolume = -1;
     	while($itemRow = $result->fetch_assoc())
     	{    	    
+            $name = trim((string) $itemRow['code']);
+            if ($name === '') continue;
     	    $count++;
     	    
     	    $close = $itemRow['close']+0;
@@ -118,7 +124,6 @@ require_once __DIR__ . '/account/bootstrap.php';
         	        $close = round($close, $decimalplace);
             }
             
-            $name = $itemRow['code'];
 
             // fix 100x error in LSE
             if (endsWith($data, ".L") && $count > 1 && $name == $nameLast) // the very last rows are different stocks' current price

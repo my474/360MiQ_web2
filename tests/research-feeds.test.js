@@ -33,7 +33,11 @@ class FixtureDB {
         $this->num_rows = count($this->rows);
     }
     function prepare($sql) { fwrite(STDERR, $sql); return $this; }
-    function bind_param(...$params) {}
+    function bind_param($types, ...$params) {
+        if (strpos(basename($_SERVER['SCRIPT_FILENAME']), 'db_top10') === 0) {
+            fwrite(STDERR, 'BIND=' . json_encode($params));
+        }
+    }
     function execute() {}
     function get_result() { return $this; }
     function close() {}
@@ -124,5 +128,21 @@ for (const prefix of ['', 'full/']) {
     const request = fixture(t, prefix);
     assert.match(request('db_top10_get.php', 'data=AAPL&isIEX=0', false, [quote]).body, /^AAPL,.*?,12/);
     assert.match(request('db_top10_name_get.php', 'data=AAPL', false, [quote]).body, /^AAPL;;Apple;NASDAQ/);
+  });
+
+  test('/' + prefix + 'Race excludes NUL-padded symbols from single-ticker requests and responses', { skip }, t => {
+    const request = fixture(t, prefix);
+    const blank = '\0'.repeat(20);
+    const rows = [{ ...quote, code: blank }, { ...quote, code: 'NKE\0\0' }];
+    for (const file of ['db_top10_get.php', 'db_top10_name_get.php']) {
+      for (const input of ['NKE', encodeURIComponent(blank) + ',nke']) {
+        const result = request(file, 'data=' + input, false, rows);
+        const params = JSON.parse(result.sql.split('BIND=')[1]);
+        assert.deepEqual(params.slice(0, 10), ['NKE', ...Array(9).fill(null)]);
+        assert.match(result.body, /^NKE[,;]/);
+        assert.doesNotMatch(result.body, /\x00/);
+        assert.equal(result.body.trim().split('\n').length, 1);
+      }
+    }
   });
 }

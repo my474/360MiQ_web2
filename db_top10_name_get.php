@@ -19,15 +19,14 @@ require_once __DIR__ . '/account/bootstrap.php';
     {
         $connection = miq_stock_db();
 
-        $data= isset($_GET["data"]) ? urldecode($_GET["data"]) : '';
+        $data = $_GET['data'] ?? '';
+        if (!is_string($data)) return;
+        $data = strtoupper(str_replace("\0", '', $data));
+        $codes = preg_split('/[,\s]+/', $data, -1, PREG_SPLIT_NO_EMPTY);
+        if (!$codes) return;
 
-        $codes = explode(",", $data);
-
-        $size = 10 - sizeof($codes);
-        for ($i = 0; $i < $size; $i++)
-        {
-            array_push($codes, "");
-        }
+        // Empty strings can match blank, NUL-padded symbols in the price tables.
+        $codes = array_pad(array_slice($codes, 0, 10), 10, null);
 
         //if ($data == "510500.SH") // EODhistorical.com has this wrong in 2015, use .SS instead as also for market breadth
             //$data = "510500.SS";
@@ -53,7 +52,8 @@ require_once __DIR__ . '/account/bootstrap.php';
 
         while($itemRow = $result->fetch_assoc())
         {
-            $code = $itemRow['code'];
+            $code = trim((string) $itemRow['code']);
+            if ($code === '') continue;
             $name_tc = $itemRow['name_tc'];
             $name_en = $itemRow['name_en'];
             $exchange = $itemRow['exchange'];
