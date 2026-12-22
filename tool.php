@@ -637,84 +637,62 @@ figure {
     color: #e8e8e8;
 }
 
-[data-theme="dark"] #tab-2 .highcharts-stocktools-wrapper,
+/* Follow the site theme even when the Stock Tools stylesheet inherits a
+   different system theme. Highcharts can rebuild the toolbar on redraw. */
+#tab-2 .highcharts-bindings-wrapper {
+    color-scheme: light;
+    --highcharts-neutral-color-3: #f7f7f7;
+    --highcharts-neutral-color-10: #e6e6e6;
+    --highcharts-button-hover-color: #e6e6e6;
+    --composer-tool-border: #dee2e6;
+    --composer-tool-text: #333;
+    --composer-tool-icon-filter: none;
+}
+
 [data-theme="dark"] #tab-2 .highcharts-bindings-wrapper {
+    color-scheme: dark;
     --highcharts-neutral-color-3: #242438;
     --highcharts-neutral-color-10: #33335a;
     --highcharts-button-hover-color: #33335a;
+    --composer-tool-border: #6f74a8;
+    --composer-tool-text: #e8e8e8;
+    --composer-tool-icon-filter: brightness(0) invert(1);
+}
+
+#tab-2 .highcharts-bindings-wrapper,
+#tab-2 .highcharts-bindings-wrapper .highcharts-menu-wrapper,
+#tab-2 .highcharts-bindings-wrapper li.highcharts-separator {
     background: transparent !important;
-    background-color: transparent !important;
     border-color: transparent !important;
 }
 
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper .highcharts-menu-wrapper {
-    background: transparent !important;
+#tab-2 .highcharts-bindings-wrapper .highcharts-submenu-wrapper,
+#tab-2 .highcharts-bindings-wrapper li:not(.highcharts-separator) {
+    background-color: var(--highcharts-neutral-color-3) !important;
+    border-color: var(--composer-tool-border) !important;
+    color: var(--composer-tool-text) !important;
+}
+
+#tab-2 .highcharts-bindings-wrapper li:not(.highcharts-separator):hover,
+#tab-2 .highcharts-bindings-wrapper li.highcharts-active {
+    background-color: var(--highcharts-button-hover-color) !important;
+}
+
+#tab-2 .highcharts-bindings-wrapper .highcharts-menu-item-btn,
+#tab-2 .highcharts-bindings-wrapper .highcharts-submenu-item-arrow,
+#tab-2 .highcharts-bindings-wrapper .highcharts-toggle-toolbar,
+#tab-2 .highcharts-bindings-wrapper .highcharts-arrow-up,
+#tab-2 .highcharts-bindings-wrapper .highcharts-arrow-down {
     background-color: transparent !important;
-    border-color: transparent !important;
-}
-
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper .highcharts-submenu-wrapper {
-    background: #242438 !important;
-    background-color: #242438 !important;
-    border-color: #6f74a8 !important;
-}
-
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper .highcharts-stocktools-toolbar li,
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper li {
-    background: #242438 !important;
-    background-color: #242438 !important;
-    border-color: #6f74a8 !important;
-    color: #e8e8e8 !important;
-}
-
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper .highcharts-stocktools-toolbar li.highcharts-separator,
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper .highcharts-stocktools-toolbar li.highcharts-separator:hover {
-    background: transparent !important;
-    background-color: transparent !important;
-    border-color: transparent !important;
-}
-
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper li > button.highcharts-menu-item-btn,
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper li > button.highcharts-menu-item-btn:hover {
-    background-color: transparent !important;
-}
-
-#tab-2 .highcharts-bindings-wrapper li > button.highcharts-submenu-item-arrow {
-    background-color: transparent !important;
+    filter: var(--composer-tool-icon-filter) !important;
 }
 
 #tab-2 .highcharts-bindings-wrapper li > button.highcharts-submenu-item-arrow:hover {
     background-color: rgba(108, 117, 125, 0.16) !important;
 }
 
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper li > button.highcharts-submenu-item-arrow {
-    background-color: transparent !important;
-}
-
 [data-theme="dark"] #tab-2 .highcharts-bindings-wrapper li > button.highcharts-submenu-item-arrow:hover {
     background-color: rgba(111, 116, 168, 0.34) !important;
-}
-
-[data-theme="dark"] #tab-2 .highcharts-toggle-toolbar {
-    background-color: transparent !important;
-    filter: brightness(0) invert(1) !important;
-}
-
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper .highcharts-stocktools-toolbar li:hover,
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper li.highcharts-active {
-    background: #33335a !important;
-    background-color: #33335a !important;
-}
-
-[data-theme="dark"] #tab-2 .highcharts-toggle-toolbar:hover {
-    background-color: transparent !important;
-}
-
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper .highcharts-menu-item-btn,
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper .highcharts-submenu-item-arrow,
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper .highcharts-arrow-up,
-[data-theme="dark"] #tab-2 .highcharts-bindings-wrapper .highcharts-arrow-down {
-    filter: brightness(0) invert(1) !important;
 }
 
 /* Optional styling for optgroup labels */
