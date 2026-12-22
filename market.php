@@ -376,7 +376,7 @@ html[data-theme="dark"] body.match-left-y-axis-to-labels .theme-left-y-axis-mono
 <script>
 var marketCriticalRequests = {
     marketData: $.ajax({
-        url: "/db_market_get.php?data=<?php echo rawurlencode($data); ?>",
+        url: "db_market_get.php?data=<?php echo rawurlencode($data); ?>",
         dataType: "text"
     }),
     <?php if ($miq_account_user): ?>

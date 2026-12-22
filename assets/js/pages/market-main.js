@@ -498,6 +498,7 @@ function tab1() {
         50,
       );
       renderedChartIds.add("chartcontainerA1");
+      if (marketPreview) return;
       yieldToBrowser().then(loadMarketFeaturedPosts);
       lazyRenderChart("chartcontainerA2", function () {
         highstock(
@@ -615,7 +616,7 @@ function tab1() {
       });
       lazyRenderChart("chartcontainerA8", function () {
         return $.ajax({
-          url: "/db_market_trendgauge_get.php?data=" + data,
+          url: "db_market_trendgauge_get.php?data=" + data,
           success: function (result) {
             var jsonObject = result.split(/\r?\n|\r/);
             var browserwidth = document.documentElement.clientWidth || document.body.clientWidth || window.innerWidth;
@@ -773,7 +774,7 @@ function openTabHash() {
     } else if (chartcontainer == "chartcontainerB1") {
       var dict = new Object();
       $.ajax({
-        url: "/db_market_get.php?data=" + short_Margin,
+        url: "db_market_get.php?data=" + short_Margin,
         success: function (result) {
           var MDM = "Margin Debt Monthly $ (bil)";
           var MDQ = "Margin Debt Quarterly Avg $ (bil)";
@@ -1014,7 +1015,7 @@ function openTabHash() {
       var isMobile = window.mobileAndTabletcheck();
       var sectorDict = new Object();
       $.ajax({
-        url: "/db_sectorperformance_get.php?data=" + tmpname,
+        url: "db_sectorperformance_get.php?data=" + tmpname,
         success: function (result) {
           var rows = result.split(/\r?\n|\r/);
           var dict_sector = new Object();
@@ -1329,7 +1330,7 @@ function openTabHash() {
     } else if (chartcontainer == "chartcontainerD1") {
       var dict = new Object();
       $.ajax({
-        url: "/db_valuationbandsIndex_get.php?data=" + benchmark,
+        url: "db_valuationbandsIndex_get.php?data=" + benchmark,
         success: function (result) {
           var EPS = [];
           var pricedata = "";
@@ -1452,7 +1453,7 @@ function openTabHash() {
     } else if (chartcontainer == "chartcontainerE1") {
       var dict = new Object();
       $.ajax({
-        url: "/db_market_get.php?data=" + data + "Adv",
+        url: "db_market_get.php?data=" + data + "Adv",
         success: function (result) {
           var jsonObject = result.split(/\r?\n|\r/);
           for (var i = 0; i < jsonObject.length; i++) {

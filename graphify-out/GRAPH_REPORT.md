@@ -1,11 +1,11 @@
 # Graph Report - .  (2026-12-22)
 
 ## Corpus Check
-- 180 files · ~837,176 words
+- 182 files · ~838,030 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1875 nodes · 3689 edges · 180 communities detected
+- 1879 nodes · 3691 edges · 182 communities detected
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
@@ -190,6 +190,8 @@
 - [[_COMMUNITY_Community 177|Community 177]]
 - [[_COMMUNITY_Community 178|Community 178]]
 - [[_COMMUNITY_Community 179|Community 179]]
+- [[_COMMUNITY_Community 180|Community 180]]
+- [[_COMMUNITY_Community 181|Community 181]]
 
 ## God Nodes (most connected - your core abstractions)
 1. `runUnsafe()` - 32 edges
@@ -928,6 +930,14 @@ Nodes (0):
 Cohesion: 1.0
 Nodes (0):
 
+### Community 180 - "Community 180"
+Cohesion: 1.0
+Nodes (0):
+
+### Community 181 - "Community 181"
+Cohesion: 1.0
+Nodes (0):
+
 ## Knowledge Gaps
 - **2 isolated node(s):** `MiqAccountRateLimitException`, `MiqAccountNotificationDeviceLimitException`
   These have ≤1 connection - possible missing edges or undocumented components.
@@ -963,157 +973,161 @@ Nodes (0):
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 - **Thin community `Community 103`** (2 nodes): `market.php`, `scatterChartNoteMarkup()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 104`** (2 nodes): `adpie()`, `AdvDecPie.js`
+- **Thin community `Community 104`** (2 nodes): `market-access.php`, `miq_market_access()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 105`** (2 nodes): `bot-detector.js`, `isHumanMove()`
+- **Thin community `Community 105`** (2 nodes): `adpie()`, `AdvDecPie.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 106`** (2 nodes): `CCASS.js`, `CCASS()`
+- **Thin community `Community 106`** (2 nodes): `bot-detector.js`, `isHumanMove()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 107`** (2 nodes): `cookieconsent.js`, `ga_ms()`
+- **Thin community `Community 107`** (2 nodes): `CCASS.js`, `CCASS()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 108`** (2 nodes): `GaugeChart.js`, `trendgauge()`
+- **Thin community `Community 108`** (2 nodes): `cookieconsent.js`, `ga_ms()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 109`** (2 nodes): `LanguageTimezone.js`, `LanguageTimezone()`
+- **Thin community `Community 109`** (2 nodes): `GaugeChart.js`, `trendgauge()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 110`** (2 nodes): `seasonality.js`, `seasonalityChart()`
+- **Thin community `Community 110`** (2 nodes): `LanguageTimezone.js`, `LanguageTimezone()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 111`** (2 nodes): `stockCompare.js`, `stockCompare()`
+- **Thin community `Community 111`** (2 nodes): `seasonality.js`, `seasonalityChart()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 112`** (2 nodes): `Treemap.js`, `treemap()`
+- **Thin community `Community 112`** (2 nodes): `stockCompare.js`, `stockCompare()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 113`** (2 nodes): `yearlyTrendChart.js`, `yearlyTrendChart()`
+- **Thin community `Community 113`** (2 nodes): `Treemap.js`, `treemap()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 114`** (2 nodes): `read()`, `account-hardening.test.js`
+- **Thin community `Community 114`** (2 nodes): `yearlyTrendChart.js`, `yearlyTrendChart()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 115`** (2 nodes): `read()`, `account-session-storage.test.js`
+- **Thin community `Community 115`** (2 nodes): `read()`, `account-hardening.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 116`** (2 nodes): `normalizeBulletMarkers()`, `llm-bullet-format.test.js`
+- **Thin community `Community 116`** (2 nodes): `read()`, `account-session-storage.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 117`** (2 nodes): `jquery()`, `market-guest-preview.test.js`
+- **Thin community `Community 117`** (2 nodes): `normalizeBulletMarkers()`, `llm-bullet-format.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 118`** (2 nodes): `snapshot()`, `notification-context.test.js`
+- **Thin community `Community 118`** (2 nodes): `fixture()`, `market-access.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 119`** (2 nodes): `read()`, `recent-search-sync.test.js`
+- **Thin community `Community 119`** (2 nodes): `jquery()`, `market-guest-preview.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 120`** (2 nodes): `tool-access.test.js`, `render()`
+- **Thin community `Community 120`** (2 nodes): `snapshot()`, `notification-context.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 121`** (2 nodes): `workspace-load.test.js`, `read()`
+- **Thin community `Community 121`** (2 nodes): `read()`, `recent-search-sync.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 122`** (1 nodes): `about-us.php`
+- **Thin community `Community 122`** (2 nodes): `tool-access.test.js`, `render()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 123`** (1 nodes): `account_export.php`
+- **Thin community `Community 123`** (2 nodes): `workspace-load.test.js`, `read()`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 124`** (1 nodes): `account_logout.php`
+- **Thin community `Community 124`** (1 nodes): `about-us.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 125`** (1 nodes): `account_settings.php`
+- **Thin community `Community 125`** (1 nodes): `account_export.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 126`** (1 nodes): `community.php`
+- **Thin community `Community 126`** (1 nodes): `account_logout.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 127`** (1 nodes): `community_moderation.php`
+- **Thin community `Community 127`** (1 nodes): `account_settings.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 128`** (1 nodes): `contact-us.php`
+- **Thin community `Community 128`** (1 nodes): `community.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 129`** (1 nodes): `contact-us2.php`
+- **Thin community `Community 129`** (1 nodes): `community_moderation.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 130`** (1 nodes): `db_autocomplete.php`
+- **Thin community `Community 130`** (1 nodes): `contact-us.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 131`** (1 nodes): `db_blogpost_get.php`
+- **Thin community `Community 131`** (1 nodes): `contact-us2.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 132`** (1 nodes): `db_featuredblogpost_get.php`
+- **Thin community `Community 132`** (1 nodes): `db_autocomplete.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 133`** (1 nodes): `db_get_CCASS_market.php`
+- **Thin community `Community 133`** (1 nodes): `db_blogpost_get.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 134`** (1 nodes): `db_get_HKHousing.php`
+- **Thin community `Community 134`** (1 nodes): `db_featuredblogpost_get.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 135`** (1 nodes): `db_get_SP500_ratio.php`
+- **Thin community `Community 135`** (1 nodes): `db_get_CCASS_market.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 136`** (1 nodes): `db_market_trendgauge_get.php`
+- **Thin community `Community 136`** (1 nodes): `db_get_HKHousing.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 137`** (1 nodes): `db_news_get.php`
+- **Thin community `Community 137`** (1 nodes): `db_get_SP500_ratio.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 138`** (1 nodes): `db_sectorperformance_get.php`
+- **Thin community `Community 138`** (1 nodes): `db_market_trendgauge_get.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 139`** (1 nodes): `db_top10_name_get.php`
+- **Thin community `Community 139`** (1 nodes): `db_news_get.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 140`** (1 nodes): `disclaimer.php`
+- **Thin community `Community 140`** (1 nodes): `db_sectorperformance_get.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 141`** (1 nodes): `econ.php`
+- **Thin community `Community 141`** (1 nodes): `db_top10_name_get.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 142`** (1 nodes): `error.php`
+- **Thin community `Community 142`** (1 nodes): `disclaimer.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 143`** (1 nodes): `footer.php`
+- **Thin community `Community 143`** (1 nodes): `econ.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 144`** (1 nodes): `footer_fullSave.php`
+- **Thin community `Community 144`** (1 nodes): `error.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 145`** (1 nodes): `header.php`
+- **Thin community `Community 145`** (1 nodes): `footer.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 146`** (1 nodes): `idx.php`
+- **Thin community `Community 146`** (1 nodes): `footer_fullSave.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 147`** (1 nodes): `LLM_cancel_job.php`
+- **Thin community `Community 147`** (1 nodes): `header.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 148`** (1 nodes): `LLM_SQLiteCreateTable.php`
+- **Thin community `Community 148`** (1 nodes): `idx.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 149`** (1 nodes): `LLM_SQLitePrintAll.php`
+- **Thin community `Community 149`** (1 nodes): `LLM_cancel_job.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 150`** (1 nodes): `LLM_SQLiteTruncate.php`
+- **Thin community `Community 150`** (1 nodes): `LLM_SQLiteCreateTable.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 151`** (1 nodes): `LLM_status.php`
+- **Thin community `Community 151`** (1 nodes): `LLM_SQLitePrintAll.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 152`** (1 nodes): `LLM_submit.php`
+- **Thin community `Community 152`** (1 nodes): `LLM_SQLiteTruncate.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 153`** (1 nodes): `meta.php`
+- **Thin community `Community 153`** (1 nodes): `LLM_status.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 154`** (1 nodes): `mysql_vars_account.php`
+- **Thin community `Community 154`** (1 nodes): `LLM_submit.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 155`** (1 nodes): `privacypolicy.php`
+- **Thin community `Community 155`** (1 nodes): `meta.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 156`** (1 nodes): `raceChart.php`
+- **Thin community `Community 156`** (1 nodes): `mysql_vars_account.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 157`** (1 nodes): `screener.php`
+- **Thin community `Community 157`** (1 nodes): `privacypolicy.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 158`** (1 nodes): `service-worker.js`
+- **Thin community `Community 158`** (1 nodes): `raceChart.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 159`** (1 nodes): `terms.php`
+- **Thin community `Community 159`** (1 nodes): `screener.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 160`** (1 nodes): `tool.php`
+- **Thin community `Community 160`** (1 nodes): `service-worker.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 161`** (1 nodes): `workspace.php`
+- **Thin community `Community 161`** (1 nodes): `terms.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 162`** (1 nodes): `writeforus.php`
+- **Thin community `Community 162`** (1 nodes): `tool.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 163`** (1 nodes): `youtube.php`
+- **Thin community `Community 163`** (1 nodes): `workspace.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 164`** (1 nodes): `youtube_get.php`
+- **Thin community `Community 164`** (1 nodes): `writeforus.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 165`** (1 nodes): `bootstrap.php`
+- **Thin community `Community 165`** (1 nodes): `youtube.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 166`** (1 nodes): `check_price_alerts.php`
+- **Thin community `Community 166`** (1 nodes): `youtube_get.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 167`** (1 nodes): `cleanup_rate_limits.php`
+- **Thin community `Community 167`** (1 nodes): `bootstrap.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 168`** (1 nodes): `process_notification_queue.php`
+- **Thin community `Community 168`** (1 nodes): `check_price_alerts.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 169`** (1 nodes): `snapshot_community_sentiment.php`
+- **Thin community `Community 169`** (1 nodes): `cleanup_rate_limits.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 170`** (1 nodes): `build.gradle.kts`
+- **Thin community `Community 170`** (1 nodes): `process_notification_queue.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 171`** (1 nodes): `bubble-price-policy.js`
+- **Thin community `Community 171`** (1 nodes): `snapshot_community_sentiment.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 172`** (1 nodes): `chatbox-runtime.test.js`
+- **Thin community `Community 172`** (1 nodes): `build.gradle.kts`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 173`** (1 nodes): `chatbox-sync.test.js`
+- **Thin community `Community 173`** (1 nodes): `bubble-price-policy.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 174`** (1 nodes): `cookieconsentrun.js`
+- **Thin community `Community 174`** (1 nodes): `chatbox-runtime.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 175`** (1 nodes): `cookieconsentruna.js`
+- **Thin community `Community 175`** (1 nodes): `chatbox-sync.test.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 176`** (1 nodes): `jquery.sparkline.min.js`
+- **Thin community `Community 176`** (1 nodes): `cookieconsentrun.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 177`** (1 nodes): `pine-script-worker.js`
+- **Thin community `Community 177`** (1 nodes): `cookieconsentruna.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 178`** (1 nodes): `community-pulse.php`
+- **Thin community `Community 178`** (1 nodes): `jquery.sparkline.min.js`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
-- **Thin community `Community 179`** (1 nodes): `stock-account-tools.php`
+- **Thin community `Community 179`** (1 nodes): `pine-script-worker.js`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 180`** (1 nodes): `community-pulse.php`
+  Too small to be a meaningful cluster - may be noise or needs more connections extracted.
+- **Thin community `Community 181`** (1 nodes): `stock-account-tools.php`
   Too small to be a meaningful cluster - may be noise or needs more connections extracted.
 
 ## Suggested Questions
