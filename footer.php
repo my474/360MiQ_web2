@@ -3363,7 +3363,7 @@ document.addEventListener('click', function(e) {
 })();
 </script>
 
-<?php if (isset($page) && ($page === 'market' || $page === 'econ') && empty($miq_account_user)): ?>
+<?php if (isset($page) && in_array($page, ['market', 'econ', 'tool'], true) && empty($miq_account_user)): ?>
 <script>
 (function () {
     const prompt = document.getElementById('research-access');
@@ -3397,19 +3397,28 @@ document.addEventListener('click', function(e) {
         timer = setTimeout(highlightButtons, 100);
     }
 
+    function showAccessPrompt() {
+        pulses.forEach(function (pulse) { pulse.cancel(); });
+        pulses = [];
+        prompt.focus({ preventScroll: true });
+        prompt.scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth', block: 'center' });
+        window.addEventListener('scroll', afterScroll, { passive: true });
+        afterScroll();
+    }
+
     document.querySelectorAll('.indicator-preview .nav-tabs a[href="#research-access"]').forEach(function (tab) {
         tab.addEventListener('click', function (event) {
             if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
             event.preventDefault();
-            pulses.forEach(function (pulse) { pulse.cancel(); });
-            pulses = [];
             if (location.hash !== tab.hash) history.pushState(history.state, '', tab.hash);
-            prompt.focus({ preventScroll: true });
-            prompt.scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth', block: 'center' });
-            window.addEventListener('scroll', afterScroll, { passive: true });
-            afterScroll();
+            showAccessPrompt();
         });
     });
+    prompt.addEventListener('showaccess', showAccessPrompt);
+    if (prompt.hasAttribute('data-requested-tab')) {
+        // Run after Race initializes and focuses its timeframe control.
+        jQuery(showAccessPrompt);
+    }
 })();
 </script>
 <?php endif; ?>

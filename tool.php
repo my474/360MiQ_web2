@@ -61,7 +61,11 @@ $tool_page_description = $is_advanced_chart_view
     <link rel="stylesheet" href="assets/css/Tabbed-Panel.css">
     <link rel="stylesheet" href="assets/css/inlinehelp.css">
     <link rel="stylesheet" href="assets/css/help-tip2.css">
+    <?php if ($miq_account_user): ?>
     <link rel="stylesheet" href="assets/js/stock-chart-engine/stock-chart-engine.css?v=20260812.1">
+    <?php else: ?>
+    <link rel="stylesheet" href="assets/css/research-preview.css">
+    <?php endif; ?>
     
 
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
@@ -1105,30 +1109,29 @@ select optgroup {
 </style>
 <?php $page = 'tool'; include "./header.php" ?>
 <body>
-    <main class="page" style="cursor: default;">
+    <main class="page<?= $miq_account_user ? '' : ' indicator-preview' ?>" style="cursor: default;">
         <section class="clean-block clean-form" style="padding: 0px 0px 30px;">
             <h1 class="sr-only">Performance Race & Chart Composer Tool – Create Visual Stock Comparisons</h1>
             <div class="container" style="padding: 30px 0px 0px;">
                 <div class="card clean-card text-center container" style="margin: 70px 0 0;padding-right:0;padding-left:0">
                     <div class="panel panel-default" style="margin:5px 0 0;">
                         <ul class="nav nav-tabs panel-heading not-selectable">
+                            <?php if ($miq_account_user): ?>
                             <li class="nav-item"><a class="nav-link active mynav-link" id="race-tab" data-bs-toggle="tab" data-bs-target="#race" role="tab" data-toggle="tab" href="#tab-1">Race</a></li>
                             <li class="nav-item"><a class="nav-link mynav-link" id="chartcomposer-tab" data-bs-toggle="tab" data-bs-target="#chartcomposer" role="tab" data-toggle="tab" href="#tab-2">Chart Composer</a></li>
                             <li class="nav-item"><a class="nav-link mynav-link" id="stockchart-tab" data-bs-toggle="tab" data-bs-target="#tab-3" role="tab" data-toggle="tab" href="#tab-3">Advanced Chart <span class="new-badge-group" data-new-badge-start="2026-07-14"><span class="timed-new-badge">NEW</span><span class="sr-only">(new feature)</span></span></a></li>
+                            <?php else: ?>
+                            <li class="nav-item"><a class="nav-link active" id="race-tab" href="#tab-1" aria-current="true">Race</a></li>
+                            <?php foreach ([2 => 'Chart Composer', 3 => 'Advanced Chart'] as $tabNumber => $tabLabel): ?>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#research-access" data-tool-tab="<?= $tabNumber ?>" title="Sign in to view" aria-describedby="research-access-title">
+                                    <svg aria-hidden="true" width="12" height="14" viewBox="0 0 12 14" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1" y="6" width="10" height="7" rx="1.5"/><path d="M3 6V4a3 3 0 0 1 6 0v2"/></svg>&nbsp;<?= $tabLabel ?>
+                                </a>
+                            </li>
+                            <?php endforeach; ?>
+                            <?php endif; ?>
                         </ul>
-                        
-                        <!-- Tab Navigation -->
-                        <!--ul class="nav nav-tabs panel-heading not-selectable">
-                            <li class="nav-item">
-                                <a class="nav-link active mynav-link" id="race-tab" data-bs-toggle="tab" data-bs-target="#race" role="tab" data-toggle="tab" href="#tab-1">Race</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link mynav-link" id="chartcomposer-tab" data-bs-toggle="tab" data-bs-target="#chartcomposer" role="tab" data-toggle="tab" href="#tab-2">Chart Composer</a>
-                            </li>
-                        </ul-->
-                        
-             
-        
+
                         <div class="tab-content panel-body">
                             <div class="tab-pane active" role="tabpanel" id="tab-1">
                                 <h2 class="sr-only">Race Chart – Watch Stocks Race Against Each Other</h2>
@@ -1182,11 +1185,12 @@ select optgroup {
                                                 <button id="shareChartRace" class="btn btn-outline-primary btn-sm" type="button" title="Share chart"><i class="fas fa-share-alt"></i> Share</button>
                                             </div>
                                         </div>
-                                        <div id="raceContainer"></div>
+                                        <div id="raceContainer"<?= $miq_account_user ? '' : ' hidden' ?>></div>
                                     </figure>
                                 </div>
                             </div>
                             
+                            <?php if ($miq_account_user): ?>
                             <div class="tab-pane" role="tabpanel" id="tab-2">
                                 <h2 class="sr-only">Chart Composer – Create Custom Charts with Any Stocks and Indicators</h2>
                                 <div class="text-center" style="margin: 15px 0;"><!--<a href="#"><img src="assets/img/Ad_h.png"></a>--></div>
@@ -1262,7 +1266,6 @@ select optgroup {
                                         </div>
                                         <button id="toolStockChartLoad" class="btn btn-primary" type="button"><i class="fas fa-search"></i> Load Chart</button>
                                         <button id="toolStockChartSaveShared" class="btn btn-outline-primary stock-chart-save-shared" type="button" hidden>Save Layout</button>
-                                        <?php if ($miq_account_user): ?>
                                         <div class="stock-chart-account-tools" aria-label="Account chart actions">
                                             <span id="toolStockChartAssetName" class="stock-chart-asset-name"></span>
                                             <button id="toolStockChartSaveAs" class="btn btn-outline-primary btn-sm" type="button">Save as…</button>
@@ -1280,7 +1283,6 @@ select optgroup {
                                             <button id="toolStockChartConflictUseServer" class="btn btn-outline-primary btn-sm" type="button">Use server</button>
                                             <button id="toolStockChartConflictSaveBoth" class="btn btn-outline-primary btn-sm" type="button">Save both</button>
                                         </div>
-                                        <?php endif; ?>
                                         <div id="toolStockChartStatus" class="stock-chart-status" aria-live="polite"></div>
                                         <div id="toolStockChartAccountSyncStatus" class="miq-chart-sync-status" aria-live="polite"></div>
                                     </div>
@@ -1308,12 +1310,23 @@ select optgroup {
                                     </section>
                                 </div>
                             </div>
+                            <?php endif; ?>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
     </main>
+    <?php if (!$miq_account_user): ?>
+    <section class="research-access" id="research-access" tabindex="-1" aria-labelledby="research-access-title">
+        <h2 id="research-access-title">Unlock Chart Composer and Advanced Chart</h2>
+        <p>Compare data series, draw on stock charts and explore technical indicators.</p>
+        <div class="research-actions">
+            <a class="research-register" href="account.php?view=register&amp;return_to=<?= rawurlencode($request_uri) ?>">Sign up free</a>
+            <a class="research-login" href="account.php?view=login&amp;return_to=<?= rawurlencode($request_uri) ?>">Sign in</a>
+        </div>
+    </section>
+    <?php endif; ?>
 <script src="https://code.highcharts.com/stock/11.4.0/highstock.js"></script>
 <script src="https://code.highcharts.com/stock/11.4.0/modules/no-data-to-display.js"></script>
 <script src="https://code.highcharts.com/stock/11.4.0/modules/exporting.js"></script>
@@ -1333,9 +1346,13 @@ window.__TOOL_PAGE_CONFIG = {
     "stockChartCodefromURL": <?php echo json_encode(isset($_GET['stockcode']) ? $_GET['stockcode'] : ((isset($_GET['tab']) && $_GET['tab'] == '3' && isset($_GET['code'])) ? $_GET['code'] : ''), JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT); ?>
 };
 </script>
-<script src="assets/js/pages/tool-main.js?v=20260619.2"></script>
+<script src="assets/js/pages/tool-main.js?v=<?= filemtime(__DIR__ . '/assets/js/pages/tool-main.js') ?>"></script>
+<?php if ($miq_account_user): ?>
+<script src="assets/js/pages/tool-composer.js?v=<?= filemtime(__DIR__ . '/assets/js/pages/tool-composer.js') ?>"></script>
+<?php endif; ?>
 <script src="assets/js/pages/tool-share.js?v=20260709.2"></script>
 <script src="assets/js/price-display-page-hooks.js?v=20260624.1"></script>
+<?php if ($miq_account_user): ?>
 <script src="assets/js/stock-chart-engine/stock-chart-engine.js?v=20260812.2"></script>
 <script src="assets/js/pages/tool-stock-chart.js?v=20260812.2"></script>
 <script>
@@ -1352,7 +1369,7 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 });
 </script>
-    
+<?php endif; ?>
 <?php include "./footer.php" ?>
     <!--<script src="assets/js/jquery.min.js"></script>-->
     <script src="assets/bootstrap/js/bootstrap.min.js"></script>
