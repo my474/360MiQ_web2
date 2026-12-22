@@ -14,10 +14,10 @@ const skip = spawnSync(php, ['-v']).error ? 'Set PHP_BINARY to run PHP rendering
 const template = fs.readFileSync(path.join(root, 'tool.php'), 'utf8')
   .replace(/include "\.\/(meta|header|footer)\.php"/g, '');
 
-function render(tab, member) {
+function render(tab, member, prefix = '/full/') {
   const setup = `<?php
     $_GET = ['tab' => '${tab}', 'stockcode' => 'AAPL'];
-    $request_uri = '/full/tool?tab=${tab}&stockcode=AAPL';
+    $request_uri = '${prefix}tool?tab=${tab}&stockcode=AAPL';
     $miq_account_user = ${member ? "['id' => 1]" : 'null'};
   ?>`;
   return execFileSync(php, ['-n'], { cwd: root, input: setup + template, encoding: 'utf8' });
@@ -34,6 +34,18 @@ for (const tab of [1, 2, 3]) {
     assert.ok(guest.includes(encodeURIComponent(`/full/tool?tab=${tab}&stockcode=AAPL`)));
   });
 }
+
+test('Race starts visible in the HTML and account links stay in the current directory', { skip }, () => {
+  for (const prefix of ['/', '/full/']) {
+    const guest = render(1, false, prefix);
+    assert.match(guest, /<div id="raceContainer"><\/div>/);
+    assert.match(guest, /src="assets\/js\/pages\/tool-main\.js/);
+    for (const view of ['login', 'register']) {
+      const target = encodeURIComponent(`${prefix}tool?tab=1&stockcode=AAPL`);
+      assert.ok(guest.includes(`href="account.php?view=${view}&amp;return_to=${target}"`));
+    }
+  }
+});
 
 test('Tool members retain both chart panels and scripts', { skip }, () => {
   const member = render(3, true);

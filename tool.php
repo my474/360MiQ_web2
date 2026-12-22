@@ -1185,7 +1185,7 @@ select optgroup {
                                                 <button id="shareChartRace" class="btn btn-outline-primary btn-sm" type="button" title="Share chart"><i class="fas fa-share-alt"></i> Share</button>
                                             </div>
                                         </div>
-                                        <div id="raceContainer"<?= $miq_account_user ? '' : ' hidden' ?>></div>
+                                        <div id="raceContainer"></div>
                                     </figure>
                                 </div>
                             </div>
